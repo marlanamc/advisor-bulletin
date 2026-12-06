@@ -1,0 +1,770 @@
+{
+  "reviewDate": "2026-11-01",
+  "scope": "58 cards due, plus link and price alerts",
+  "reviews": [
+    {
+      "id": "0eVYeSFI5mYzoSfBwGnW",
+      "title": "World Education Services (WES)",
+      "status": "verified",
+      "sources": [
+        "https://www.wes.org/evaluations/",
+        "https://www.wes.org/contact-us/"
+      ],
+      "note": "Prices corrected in first batch; official contact page confirms phone and support hours."
+    },
+    {
+      "id": "1M6B51yR1r2plxoyWkg3",
+      "title": "My Brother's Keeper",
+      "status": "verified",
+      "sources": [
+        "https://www.boston.gov/departments/black-male-advancement/my-brothers-keeper-boston"
+      ],
+      "note": "Official city page confirms ages 8–30, programs, phone and email."
+    },
+    {
+      "id": "20nEfN1q1rjMstkDtizM",
+      "title": "Maverick Landing Community Services",
+      "status": "verified-with-corrections",
+      "sources": [
+        "https://mlcsboston.org/housing-and-support-services"
+      ],
+      "note": "Official housing service page confirms community access and current office phone; replace old number."
+    },
+    {
+      "id": "2ARioOYAVid5tF3Jw7PI",
+      "title": "Project Citizenship",
+      "status": "verified",
+      "sources": [
+        "https://projectcitizenship.org/apply-with-project-citizenship/become-a-citizen-citizenship-services/",
+        "https://projectcitizenship.org/contact/"
+      ],
+      "note": "Provider confirms study materials, interview support and class referrals. Clarify that language support depends on availability and do not promise free classes from referral partners.",
+      "previousReview": {
+        "status": "needs-confirmation",
+        "note": "Current intake and contact pages confirm free help, phone and 11 Beacon Street address. Language support and test/English-class referrals still require confirmation.",
+        "sources": [
+          "https://projectcitizenship.org/",
+          "https://projectcitizenship.org/apply-with-project-citizenship/",
+          "https://projectcitizenship.org/contact/"
+        ]
+      }
+    },
+    {
+      "id": "3Z4kOOvc9CKKrCjKvF5u",
+      "title": "BCYF Paris Street",
+      "status": "needs-confirmation",
+      "sources": [
+        "https://www.boston.gov/departments/boston-centers-youth-families/bcyf-paris-street",
+        "https://ymcaboston.org/wp-content/uploads/2026/04/YMCA-of-Greater-Boston-Grocery-Bag-Distribution-Program.pdf"
+      ],
+      "note": "Call to confirm food pickup is walk-in and whether bags are needed; April YMCA flyer lists Tuesday/Friday noon–2pm.",
+      "previousReview": {
+        "status": "needs-confirmation",
+        "note": "Center contact/hours and YMCA Tuesday/Friday noon–2pm food site confirmed. No-appointment and bring-bags instructions need provider confirmation.",
+        "sources": [
+          "https://www.boston.gov/departments/boston-centers-youth-families/bcyf-paris-street",
+          "https://ymcaboston.org/wp-content/uploads/2026/04/YMCA-of-Greater-Boston-Grocery-Bag-Distribution-Program.pdf"
+        ]
+      }
+    },
+    {
+      "id": "41UtfHEQqtsi4tMcD29o",
+      "title": "MA State Public Housing",
+      "status": "verified",
+      "sources": [
+        "https://www.mass.gov/orgs/public-housing-programs"
+      ],
+      "note": "State confirms contact, CHAMP and income-based rent. Clarify that waiting times vary.",
+      "previousReview": {
+        "status": "needs-confirmation",
+        "note": "State page confirms CHAMP, income-based rent and program groups. Confirm main phone and waitlist guidance before final sign-off.",
+        "sources": [
+          "https://www.mass.gov/orgs/public-housing-programs"
+        ]
+      }
+    },
+    {
+      "id": "4ONjF1DgFQ0pG2eCh9l5",
+      "title": "MassHire Metro North Career Center (Chelsea)",
+      "status": "verified",
+      "sources": [
+        "https://masshiremncareers.com/jobseekers/getting-started/",
+        "https://masshiremncareers.com/contact/"
+      ],
+      "note": "Provider confirms computers and career counseling, membership orientation and walk-in hours. Remove unsupported printer/phone guarantee and clarify first-Wednesday exception.",
+      "previousReview": {
+        "status": "needs-confirmation",
+        "note": "Official location page confirms Chelsea phone/address/walk-in hours. Free equipment and job-counselor access need confirmation.",
+        "sources": [
+          "https://masshiremncareers.com/career-centers/"
+        ]
+      }
+    },
+    {
+      "id": "5TNjFZWVkLrKsymPAHxO",
+      "title": "Family Preparedness",
+      "status": "verified",
+      "sources": [
+        "https://miracoalition.org/family-preparedness/"
+      ],
+      "note": "Official MIRA page provides multilingual emergency planning packets and legal support referrals."
+    },
+    {
+      "id": "5v2i2ZzQJ6dGva2bBQw9",
+      "title": "RAFT (Residential Assistance for Families in Transition)",
+      "status": "verified-with-corrections",
+      "sources": [
+        "https://www.mass.gov/how-to/apply-for-raft-emergency-help-for-housing-costs"
+      ],
+      "note": "Official state page opened in browser confirms cap and eligible costs; clarify 12-month limit."
+    },
+    {
+      "id": "6yofpUiJxpWMgaltCe7n",
+      "title": "HomeBASE",
+      "status": "verified-with-corrections",
+      "sources": [
+        "https://www.mass.gov/info-details/homebase"
+      ],
+      "note": "Browser state page confirms EA shelter eligibility is required; replace overly broad eligibility claim."
+    },
+    {
+      "id": "7CsAmPepfWdAFnYUL5XL",
+      "title": "988 Suicide & Crisis Lifeline",
+      "status": "verified",
+      "sources": [
+        "https://988lifeline.org/",
+        "https://988lifeline.org/confidentiality/",
+        "https://988lifeline.org/privacy-policy/"
+      ],
+      "note": "Official homepage confirms free 24/7/365 availability. Confidentiality statement updated August 2026 distinguishes confidentiality from anonymity and describes permitted data sharing. English/Spanish wording clarified and policy linked.",
+      "previousReview": {
+        "status": "needs-confirmation",
+        "note": "Connected hotline directory confirms identity, phone/text and Spanish support. Full availability/privacy verification remains with operator; date unchanged.",
+        "sources": [
+          "https://988lifeline.org/"
+        ]
+      },
+      "previousPolicyReview": {
+        "status": "needs-confirmation",
+        "note": "Directory confirms identity and service channels but does not substantiate the full privacy/availability wording. Administrative policy review remains; do not use the crisis line for directory-maintenance questions.",
+        "sources": [
+          "https://988lifeline.org/"
+        ]
+      }
+    },
+    {
+      "id": "9uBbhgwh5IMrGoq7DSDB",
+      "title": "YMCA Grocery Bag Distribution",
+      "status": "needs-confirmation",
+      "sources": [
+        "https://ymcaboston.org/community-and-food-access/food-access/",
+        "https://ymcaboston.org/wp-content/uploads/2026/04/YMCA-of-Greater-Boston-Grocery-Bag-Distribution-Program.pdf"
+      ],
+      "note": "Call for current recurring pickup schedules and appointment rules. The April 2026 flyer is available, but the current food-access page emphasizes weekly mobile-market schedules.",
+      "previousReview": {
+        "status": "needs-confirmation",
+        "note": "All four East Boston distribution rows match the April 2026 official PDF. Confirm schedule remains current and program contact before dating as verified.",
+        "sources": [
+          "https://ymcaboston.org/eastboston/",
+          "https://ymcaboston.org/wp-content/uploads/2026/04/YMCA-of-Greater-Boston-Grocery-Bag-Distribution-Program.pdf"
+        ]
+      }
+    },
+    {
+      "id": "AFJD1xzk8OBGa5KWD784",
+      "title": "Massachusetts HiSET",
+      "status": "verified",
+      "sources": [
+        "https://hiset.org/massachusetts/"
+      ],
+      "note": "Official Massachusetts HiSET page links the existing login and confirms test registration/scores; no application submitted."
+    },
+    {
+      "id": "FGVi15mOY87toPVemNgK",
+      "title": "Massachusetts Behavioral Health Help Line",
+      "status": "verified",
+      "sources": [
+        "https://www.masshelpline.com/"
+      ],
+      "note": "Official site confirms phone/text, 24/7 service, confidentiality, no insurance requirement and interpretation."
+    },
+    {
+      "id": "FdXxAGjLxT1AjhqycvTB",
+      "title": "East Boston ABCD Mobile Food Pop‑Ups",
+      "status": "needs-confirmation",
+      "sources": [
+        "https://bostonabcd.org/location/east-boston-apac/",
+        "https://bostonabcd.org/service_categories/food/"
+      ],
+      "note": "Current local APAC contact confirmed. Monthly pop-up operation and eligibility remain unconfirmed; direct inquiries to the published local office.",
+      "previousReview": {
+        "status": "needs-confirmation",
+        "note": "Current ABCD food directory does not substantiate monthly mobile truck or 617-208-8677. Ask East Boston APAC about current pop-ups.",
+        "sources": [
+          "https://bostonabcd.org/service_categories/food/"
+        ]
+      }
+    },
+    {
+      "id": "GYzJeniWH0opHwWchmUw",
+      "title": "Eastie Farm",
+      "status": "verified",
+      "sources": [
+        "https://eastiefarm.com/contact/",
+        "https://eastiefarm.com/about/",
+        "https://eastiefarm.com/food/"
+      ],
+      "note": "Official contact page corrects phone to 0767. Provider confirms SNAP/HIP participation; seasonal updates replace a fixed distribution schedule.",
+      "previousReview": {
+        "status": "needs-confirmation",
+        "note": "Listed hours exactly match Mutual Aid Eastie, not the farm. Official food page lists seasonal distributions and update channel; current SNAP/HIP acceptance and phone still need confirmation.",
+        "sources": [
+          "https://eastiefarm.com/food/"
+        ]
+      }
+    },
+    {
+      "id": "Gpa30JCZ52KT3sTtpgtv",
+      "title": "MassLegalHelp",
+      "status": "verified",
+      "sources": [
+        "https://www.masslegalhelp.org/about/contact-us",
+        "https://mlri.org/"
+      ],
+      "note": "Official contact policy says no personal legal advice. Remove MLRI administrative office details from this online-information card.",
+      "previousReview": {
+        "status": "needs-confirmation",
+        "note": "Website service description confirmed. Card includes MLRI office phone/address, not clearly a client intake service; clarify contact before verification.",
+        "sources": [
+          "https://www.masslegalhelp.org/"
+        ]
+      }
+    },
+    {
+      "id": "JQwr3MbZChtEjReg1Qyb",
+      "title": "Mayor's Office for Immigrant Advancement (MOIA)",
+      "status": "verified-with-corrections",
+      "sources": [
+        "https://www.boston.gov/departments/immigrant-advancement/free-immigration-consultations"
+      ],
+      "note": "Official city page confirms appointment-only phone advice and no representation."
+    },
+    {
+      "id": "N71pr8wPfU2aCNHlAcnT",
+      "title": "Health Care For All Massachusetts",
+      "status": "verified",
+      "sources": [
+        "https://hcfama.org/hcfas-helpline/"
+      ],
+      "note": "Official HelpLine page confirms services, languages, phone and address."
+    },
+    {
+      "id": "NUCy4trgIRW9XKpXg482",
+      "title": "MBTA Reduced Fare (Income-Eligible)",
+      "status": "verified-with-corrections",
+      "sources": [
+        "https://www.mbta.com/fares/reduced/income-eligible",
+        "https://bostonabcd.org/service/mbta/"
+      ],
+      "note": "MBTA browser page and ABCD confirm ages, discounts and application support. Clarify approved assistance programs."
+    },
+    {
+      "id": "NoCUCweDQzSY3HOtWiRf",
+      "title": "Court Forms Online",
+      "status": "verified",
+      "sources": [
+        "https://courtformsonline.org"
+      ],
+      "note": "Browser confirms free Massachusetts guided form preparation and category-based help."
+    },
+    {
+      "id": "OxBuTnTY0jKB5LluTMRy",
+      "title": "Roxbury Community College",
+      "status": "verified",
+      "sources": [
+        "https://rcc.mass.edu/enroll/steps-to-apply/",
+        "https://www.rcc.mass.edu/catalog/current/directions-and-parking/getting-here.html"
+      ],
+      "note": "Official admissions page confirms existing phone; current catalog confirms campus across from Roxbury Crossing.",
+      "previousReview": {
+        "status": "needs-confirmation",
+        "note": "Programs and admissions site confirmed. Published card phone and transit/location details require contact-page confirmation.",
+        "sources": [
+          "https://rcc.mass.edu/"
+        ]
+      }
+    },
+    {
+      "id": "OxkqctNYJZlJkkmH9hKm",
+      "title": "Massachusetts Attorney General’s Office",
+      "status": "verified",
+      "sources": [
+        "https://www.mass.gov/locations/attorney-generals-office-boston",
+        "https://www.mass.gov/files/documents/2018/10/05/Consumer%20Complaint%20CARD%20100218.pdf"
+      ],
+      "note": "Official office page confirms address/phone; consumer complaint form confirms no individual representation.",
+      "previousReview": {
+        "status": "needs-confirmation",
+        "note": "Browser confirms complaint routes and main phone. Verify office address and non-representation wording before full sign-off.",
+        "sources": [
+          "https://www.mass.gov/orgs/office-of-the-attorney-general",
+          "https://www.mass.gov/orgs/office-of-the-attorney-general"
+        ]
+      }
+    },
+    {
+      "id": "RZM8G22VAVJ4C9ywlksI",
+      "title": "East Boston ABCD (SNAP Assistance)",
+      "status": "verified",
+      "sources": [
+        "https://bostonabcd.org/location/east-boston-apac/",
+        "https://bostonabcd.org/service/food-stampssnap/"
+      ],
+      "note": "East Boston APAC explicitly lists SNAP help and its local phone, address and office hours.",
+      "previousReview": {
+        "status": "needs-confirmation",
+        "note": "Service and document guidance confirmed. Card phone is general SNAP/Mattapan contact; confirm preferred East Boston intake contact.",
+        "sources": [
+          "https://bostonabcd.org/service/food-stampssnap/"
+        ]
+      }
+    },
+    {
+      "id": "Wr5OxhlYHI2AVqLSbjDa",
+      "title": "Help Paying for College (OSFA)",
+      "status": "verified-with-corrections",
+      "sources": [
+        "https://www.mass.edu/osfa/programs/masseducate.asp"
+      ],
+      "note": "Official eligibility rules require more than MA graduation; remove automatic-qualification promise."
+    },
+    {
+      "id": "XrFRTpcTXKObO9GbwtGj",
+      "title": "East Boston Adult Family Shelter (formerly Crossroads Family Center)",
+      "status": "verified",
+      "sources": [
+        "https://www.stmaryscenterma.org/crossroads",
+        "https://www.mass.gov/how-to/review-eligibility-apply-for-emergency-assistance-ea-family-shelter"
+      ],
+      "note": "State confirms shelter application route; provider confirms pantry serves community. Remove universal pantry eligibility promise; pantry rules remain in separate call follow-up.",
+      "previousReview": {
+        "status": "needs-confirmation",
+        "note": "Shelter identity, address, phone and pantry confirmed. Confirm current referral path and pantry open-to-everyone claim.",
+        "sources": [
+          "https://www.stmaryscenterma.org/crossroads"
+        ]
+      }
+    },
+    {
+      "id": "Z6nHAJNi8iGKv2TsYreE",
+      "title": "Agencia ALPHA",
+      "status": "verified",
+      "sources": [
+        "https://www.agenciaalpha.org/contact-us/",
+        "https://www.agenciaalpha.org/legalization-program/"
+      ],
+      "note": "Legal services and East Boston branch address/Thursday-Saturday hours confirmed."
+    },
+    {
+      "id": "adVC7hL5kgoIwEqrZlTP",
+      "title": "Community Healing Response Network",
+      "status": "verified-with-corrections",
+      "sources": [
+        "https://www.boston.gov/departments/boston-public-health-commission/community-healing-response-network"
+      ],
+      "note": "Official city page lists 7am–midnight staffed hours and overnight voicemail."
+    },
+    {
+      "id": "aql8YOrvxHJErHNBi0z0",
+      "title": "Lawyers for Civil Rights",
+      "status": "verified",
+      "sources": [
+        "https://lawyersforcivilrights.org/what-we-do/bizgrow/",
+        "https://lawyersforcivilrights.org/resources"
+      ],
+      "note": "Current BizGrow page confirms free workshops and business legal help.",
+      "previousReview": {
+        "status": "needs-confirmation",
+        "note": "Correct office address from official homepage. Current small-business workshop availability still needs confirmation.",
+        "sources": [
+          "https://lawyersforcivilrights.org/"
+        ]
+      }
+    },
+    {
+      "id": "bIdUAEAN2wXjJxFmi7Ut",
+      "title": "Mutual Aid Eastie",
+      "status": "verified",
+      "sources": [
+        "https://mutualaideastie.org/",
+        "https://mutualaideastie.org/what-we-do/"
+      ],
+      "note": "Provider homepage and program page confirm contact, office hours, food support and childcare licensing assistance."
+    },
+    {
+      "id": "c1CzwnEaMjgyo6VVUB2k",
+      "title": "Rian Immigrant Center",
+      "status": "verified-with-corrections",
+      "sources": [
+        "https://www.riancenter.org/consultations/",
+        "https://www.riancenter.org/what/immigration-legal-services/"
+      ],
+      "note": "Replace old address and Wednesday clinic with current phone intake and library-clinic instructions; representation may have a fee."
+    },
+    {
+      "id": "d7e0iokDWH8Rg3Rangep",
+      "title": "Mass Legal Resource Finder",
+      "status": "verified",
+      "sources": [
+        "https://masslrf.org/en/home",
+        "https://masslrf.org/en/contact-us"
+      ],
+      "note": "Browser contact page confirms online referral service, not personal legal advice. Remove unrelated MLRI office contact from public card.",
+      "previousReview": {
+        "status": "needs-confirmation",
+        "note": "Interactive referral tool works in browser. Card includes a phone/address not on tool homepage; confirm appropriate public contact.",
+        "sources": [
+          "https://masslrf.org/en/home"
+        ]
+      }
+    },
+    {
+      "id": "e7aGhmTIECOBwS3KlAjp",
+      "title": "La Comunidad",
+      "status": "needs-confirmation",
+      "sources": [
+        "https://lacomunidadinc.org/services-servicios",
+        "https://lacomunidadinc.org/contact-us%2Fcontactanos"
+      ],
+      "note": "Published services confirm immigration, tax/translation and adult classes, but no fee schedule or current youth program. Replace unsupported promises with current service list; call for fees/youth details.",
+      "previousReview": {
+        "status": "needs-confirmation",
+        "note": "Official services page confirms immigration, taxes, translation and English classes. Current fees and youth-program claim require confirmation.",
+        "sources": [
+          "https://lacomunidadinc.org/",
+          "https://lacomunidadinc.org/services-servicios"
+        ]
+      }
+    },
+    {
+      "id": "e8ZdCGj1ws7PIWJQpfLJ",
+      "title": "Neighborhood of Affordable Housing (NOAH)",
+      "status": "needs-confirmation",
+      "sources": [
+        "https://noahcdc.org/contact"
+      ],
+      "note": "Call for current office hours and walk-in/appointment policy; contact page confirms phone/address but omits hours.",
+      "previousReview": {
+        "status": "needs-confirmation",
+        "note": "Official education page lists English classes at $20 per cycle; remove free claim. Office hours still need direct confirmation.",
+        "sources": [
+          "https://noahcdc.org/education-leadership",
+          "https://noahcdc.org/contact"
+        ]
+      }
+    },
+    {
+      "id": "eWEm0kaRoE5fLCgUEGB4",
+      "title": "Mass 211",
+      "status": "verified",
+      "sources": [
+        "https://mass211.org/",
+        "https://mass211.org/sites/mass211/files/211ExpandsProgram26%20%28003%29.pdf"
+      ],
+      "note": "Provider 2026 program announcement confirms free multilingual 24/7 information and referral."
+    },
+    {
+      "id": "esQ9KOR0Bicmf6eqLF8o",
+      "title": "EBNHC Women, Infants & Children (WIC)",
+      "status": "verified-with-corrections",
+      "sources": [
+        "https://www.ebnhc.org/en/care-and-services/programs/wic/"
+      ],
+      "note": "Provider lists Monday–Friday hours only and automatic income eligibility, not automatic program eligibility."
+    },
+    {
+      "id": "fhCnwDwvboYyJAAcyAZg",
+      "title": "East Boston Social Centers",
+      "status": "verified",
+      "sources": [
+        "https://www.ebsocialcenters.org/contact-us/",
+        "https://www.ebsocialcenters.org/active-adults",
+        "https://www.ebsocialcenters.org/"
+      ],
+      "note": "Official program and contact pages confirm family services, 55+ program, address, phone and contact hours."
+    },
+    {
+      "id": "fjkODcHh2e36UWlTkCpD",
+      "title": "Central Community Church (Food Pantry)",
+      "status": "verified-with-corrections",
+      "sources": [
+        "https://www.bostonccc.org/more-about-the-food-pantry.html"
+      ],
+      "note": "Official pantry page confirms Monday 1pm, holiday exceptions, no preregistration/ID. Emergency-appointment claim not supported; replace with current intake instructions."
+    },
+    {
+      "id": "ftfx4zJIL11IfQjhSKIo",
+      "title": "East Boston Community Council",
+      "status": "needs-confirmation",
+      "sources": [
+        "https://www.mass.gov/info-details/ori-community-partners-directory"
+      ],
+      "note": "State ORI directory confirms phone and 282 Meridian address. Replace suspect website links with the state listing; call to confirm legitimate website and current classes.",
+      "previousReview": {
+        "status": "needs-confirmation",
+        "note": "Homepage contains unrelated pharmaceutical spam, also confirmed in browser. Possible site compromise; verify trusted contact and current services before marking verified.",
+        "sources": [
+          "https://ebecc.org/"
+        ]
+      }
+    },
+    {
+      "id": "h0qazDzNhQd0uaPFjAMJ",
+      "title": "Boston Public Library - East Boston",
+      "status": "verified-with-corrections",
+      "sources": [
+        "https://www.bpl.org/locations/east-boston/",
+        "https://www.bpl.org/printing/",
+        "https://www.bpl.org/ell/"
+      ],
+      "note": "Branch hours confirmed. Replace literacy-office phone with branch number and clarify printing allowance and group registration."
+    },
+    {
+      "id": "kw2XSXtjJITiQLwFtFGn",
+      "title": "Mayor’s Office of Housing – Office of Housing Stability",
+      "status": "verified-with-corrections",
+      "sources": [
+        "https://www.boston.gov/departments/housing/office-housing-stability"
+      ],
+      "note": "Official city page gives new address and weekday help; remove unsupported recurring Tuesday clinic row."
+    },
+    {
+      "id": "lTmhiEkakugMzF3ENoeZ",
+      "title": "Project Bread FoodSource Hotline",
+      "status": "verified",
+      "sources": [
+        "https://projectbread.org/foodsource-hotline"
+      ],
+      "note": "Official hotline page confirms phone/text, multilingual SNAP assistance and published hours."
+    },
+    {
+      "id": "mPDgv7Ap1o8vhzYlF5Nh",
+      "title": "Permission to Share Your Case Info (ICE/DHS)",
+      "status": "verified",
+      "sources": [
+        "https://www.ice.gov/node/60831",
+        "https://www.ice.gov/file-download/download/public/80510"
+      ],
+      "note": "Official Spanish Form 60-001 confirms 90-day default unless specified otherwise and revocation through ICE. Clarify limited authorization.",
+      "previousReview": {
+        "status": "needs-confirmation",
+        "note": "Official browser page confirms Form 60-001 and download. PDF unavailable to text fetch; 90-day expiry and revocation wording need verification against form.",
+        "sources": [
+          "https://www.ice.gov/node/60831"
+        ]
+      }
+    },
+    {
+      "id": "nWNbF0kTMBqkUOnn9BAX",
+      "title": "Boston Housing Authority (State-Assisted Housing)",
+      "status": "verified",
+      "sources": [
+        "https://www.bostonhousing.org/en/Applications/Apply-for-Housing.aspx",
+        "https://www.bostonhousing.org/BHA/media/Documents/Annual%20Plan/State%20Plan%202025/final-State-Annual-Plan-submitted-to-EOHLC-013025.pdf",
+        "https://www.mass.gov/orgs/public-housing-programs"
+      ],
+      "note": "Official BHA 2026 plan confirms main phone; state page confirms income-based public housing rent. State and federal applications must be distinguished.",
+      "previousReview": {
+        "status": "needs-confirmation",
+        "note": "Official BHA page confirms separate state application. State housing immigration eligibility supported by MassLegalHelp; confirm income-based rent/contact before final sign-off.",
+        "sources": [
+          "https://www.bostonhousing.org/en/Applications/Apply-for-Housing.aspx"
+        ]
+      }
+    },
+    {
+      "id": "nnaMculsnndTpOWtnqF6",
+      "title": "MassLINKS Free Online Classes",
+      "status": "verified-with-corrections",
+      "sources": [
+        "https://www.masslinks.org/"
+      ],
+      "note": "Official site describes live classes on scheduled days, not entirely self-paced learning."
+    },
+    {
+      "id": "oFe0iexVA1riSpg1zG2D",
+      "title": "MIRA Coalition",
+      "status": "verified",
+      "sources": [
+        "https://miracoalition.org/citizenship/mira-citizenship-application-assistance/",
+        "https://miracoalition.org/resources/immigration-helpline/"
+      ],
+      "note": "Provider confirms free citizenship clinics and office appointments, with dedicated citizenship contact. Do not advertise the past clinic date.",
+      "previousReview": {
+        "status": "needs-confirmation",
+        "note": "Official helpline page lists new office address and dedicated callback number; citizenship workshop availability remains to confirm.",
+        "sources": [
+          "https://miracoalition.org/resources/immigration-helpline/"
+        ]
+      }
+    },
+    {
+      "id": "pvlMYEM1KKdB4rmS1j0J",
+      "title": "East Boston Soup Kitchen",
+      "status": "needs-confirmation",
+      "sources": [
+        "https://www.ebcsk.org/",
+        "https://www.ebcsk.org/about"
+      ],
+      "note": "Provider confirms Tuesday service but not all three time windows, phone, or intake documentation rules. Call to confirm.",
+      "previousReview": {
+        "status": "needs-confirmation",
+        "note": "Official site confirms Tuesday food service, but not three listed time windows, phone or no-income-proof rule. Confirm with organization.",
+        "sources": [
+          "https://www.ebcsk.org/"
+        ]
+      }
+    },
+    {
+      "id": "rSncRxrz2yhcy4Rs4zfO",
+      "title": "Metro Housing Boston",
+      "status": "verified-with-corrections",
+      "sources": [
+        "https://www.metrohousingboston.org/about/contact-us/",
+        "https://mhbportal.org/"
+      ],
+      "note": "Provider contact page confirms resource-line phone, RAFT help and appointments; provider portal confirms address."
+    },
+    {
+      "id": "rVB5pS7wdbfg2YFq5xnN",
+      "title": "East Boston Adult Family Shelter - Our Daily Bread Pantry",
+      "status": "needs-confirmation",
+      "sources": [
+        "https://www.stmaryscenterma.org/crossroads"
+      ],
+      "note": "Call for pantry days/hours, ID/address rules and exceptions; current provider page gives no intake schedule.",
+      "previousReview": {
+        "status": "needs-confirmation",
+        "note": "Provider confirms pantry at 56 Havre St but does not publish Sunday/Wednesday hours, ID/address rules or no-document exception. Call pantry.",
+        "sources": [
+          "https://www.stmaryscenterma.org/crossroads"
+        ]
+      }
+    },
+    {
+      "id": "rhimw0Eete9pY9qKwbOf",
+      "title": "NeighborHealth (formerly East Boston Neighborhood Health Center)",
+      "status": "verified",
+      "sources": [
+        "https://www.neighborhealth.com/en/community/east-boston/",
+        "https://www.neighborhealth.com/en/care-and-services/services/",
+        "https://www.neighborhealth.com/en/non-discrimination-notice/",
+        "https://www.neighborhealth.com/en/patients-and-visitors/insurance-options/"
+      ],
+      "note": "Provider confirms location hours, dental primary-care requirement, vision services and access regardless of insurance/ability to pay. Clarify service-specific appointments.",
+      "previousReview": {
+        "status": "needs-confirmation",
+        "note": "New-patient service confirmed. Hours depend on clinic; confirm card hours for 20 Maverick Square and current dental/eye intake.",
+        "sources": [
+          "https://www.neighborhealth.com/en/"
+        ]
+      }
+    },
+    {
+      "id": "s5IIOgQvt2YoLXfyJZI9",
+      "title": "Mayor’s Health Line",
+      "status": "verified",
+      "sources": [
+        "https://www.boston.gov/government/cabinets/boston-public-health-commission/about-health-commission/mayors-health-line"
+      ],
+      "note": "Official city page confirms service, phone and weekday 9am–5pm hours."
+    },
+    {
+      "id": "tzZSsuElGbd1jNgnEsWN",
+      "title": "Massachusetts Rental Voucher Program (MRVP)",
+      "status": "verified",
+      "sources": [
+        "https://www.mass.gov/how-to/apply-for-the-massachusetts-rental-voucher-program-mrvp",
+        "https://www.mass.gov/doc/mrvp-faq/download",
+        "https://housingapplication.mass.gov/"
+      ],
+      "note": "Official application page and state FAQ confirm income-based rent and no immigration-status verification; CHAMP link corrected."
+    },
+    {
+      "id": "v1y3hzvIONtX9BLeJ188",
+      "title": "Learn About the HSE Test (DESE)",
+      "status": "verified",
+      "sources": [
+        "https://www.doe.mass.edu/hse/"
+      ],
+      "note": "DESE confirms GED/HiSET information and combining subtest scores."
+    },
+    {
+      "id": "xY4Cpj9SJn6Ml4AZ82Lw",
+      "title": "Metrolist",
+      "status": "verified",
+      "sources": [
+        "https://www.boston.gov/metrolist"
+      ],
+      "note": "Current page lists Housing department phone and directs listing-specific questions to property managers; replace legacy number.",
+      "previousReview": {
+        "status": "needs-confirmation",
+        "note": "City page confirms listings and email subscription; card phone needs confirmation.",
+        "sources": [
+          "https://www.boston.gov/metrolist"
+        ]
+      }
+    },
+    {
+      "id": "yHcQps4ebiQYp1LCQ3ho",
+      "title": "City Life/Vida Urbana",
+      "status": "verified-with-corrections",
+      "sources": [
+        "https://www.clvu.org/meeting_info"
+      ],
+      "note": "Official meeting page confirms start times, locations and separate English/Spanish meetings; end times not published."
+    },
+    {
+      "id": "yZm4YeBksjz9am97cMn2",
+      "title": "Salvation Army of Chelsea/East Boston",
+      "status": "needs-confirmation",
+      "sources": [
+        "https://easternusa.salvationarmy.org/massachusetts/chelsea/",
+        "https://easternusa.salvationarmy.org/massachusetts/chelsea/alleviate-hunger",
+        "https://easternusa.salvationarmy.org/massachusetts/boston-holiday-help/"
+      ],
+      "note": "Provider pages conflict on pantry times: service page says Tue/Thu 10am–1pm; branch footer says Thursday 9am–noon, with registration Mon–Wed 9am–noon. Appointment requirement and office hours confirmed. Call for current pantry schedule, baby supplies and youth age limits.",
+      "previousReview": {
+        "status": "needs-confirmation",
+        "note": "Official branch exists; pantry schedule, baby supplies, holiday intake and after-school age limit need branch confirmation.",
+        "sources": [
+          "https://easternusa.salvationarmy.org/massachusetts/chelsea/"
+        ]
+      }
+    },
+    {
+      "id": "z8etC01nAXNPcZ0wuHo0",
+      "title": "Greater Boston Legal Services",
+      "status": "verified-with-corrections",
+      "sources": [
+        "https://www.gbls.org/get-legal-help",
+        "https://www.gbls.org/about-us/locations-and-directions",
+        "https://www.gbls.org/about-us/locations-and-directions"
+      ],
+      "note": "Published intake instructions confirm a separate housing phone and hours; add exception in both languages."
+    },
+    {
+      "id": "zLiCrfxgtMGs80hPA6Ey",
+      "title": "SafeLink Domestic Violence Hotline",
+      "status": "verified-with-corrections",
+      "sources": [
+        "https://casamyrna.org/get-support/safelink/"
+      ],
+      "note": "Operator confirms free 24/7 confidential support and interpretation. Use published privacy wording."
+    }
+  ],
+  "liveUpdatesApplied": true,
+  "validation": "Every changed field matched live readback; 62 resource unit tests passed.",
+  "followupSummary": "20 live cards updated; 16 additional cards verified; all changed fields passed live readback. 48 of original 58 now verified; 10 remain unresolved.",
+  "policyFollowupSummary": "988 policy checked against official sources and live update verified. 49 of original 58 cards verified; 9 cards remain across 8 provider follow-ups."
+}

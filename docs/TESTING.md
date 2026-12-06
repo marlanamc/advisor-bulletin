@@ -3,35 +3,19 @@
 ## Overview
 The project has three separate suites: Node unit tests, Firestore security-rule tests, and Playwright browser tests across four viewport sizes.
 
-## Weekly check-in
+## Maintenance check-in
 
-1. Open [GitHub Actions](https://github.com/marlanamc/advisor-bulletin/actions). Check **Full Playwright Matrix** as well as **Production Health Check**; a healthy live site does not mean the browser suite passed. Read the most recent completed run and its failed step, including retries/flaky tests and the downloadable Playwright report.
-2. Review [open issues](https://github.com/marlanamc/advisor-bulletin/issues). Prioritize failed tests or broken student links, then resource accuracy. Review five due resource cards per session. Compare the card with the organization's current information before pressing **Verified today** in the portal.
-3. After code changes, run `npm run test:check`. This stops at the first failing suite. To debug only a browser spec, use `npm test -- tests/story-row-collapse.spec.js --project=mobile`.
-4. After merging, confirm the **Deploy to Firebase** run succeeds and check the live student and advisor pages. Use [the demo checklist](Demo-Test-Checklist.md) for the manual flows.
+Review failed GitHub Actions runs and current issues when notified. Price reviews run at most once every 90 days; resource freshness and link checks continue automatically. Verify resource details from official websites, public social accounts, or reliable public directories. Remove unsupported details, or unpublish a resource if its availability and access instructions cannot be verified publicly; phone outreach is not required.
 
-The full matrix runs on pull requests to `main`, weekly on Mondays, and manually through **Run workflow**. Deploys run unit/rules tests plus desktop and mobile browser tests. These workflow changes take effect on GitHub once merged; local edits alone do not update CI.
+### Maintenance reviewed December 5, 2026
 
-### Backlog reviewed October 1, 2026
+- Resource issues #12 and #31 are resolved. The December review verified 96 published resources with none overdue; the unsupported ABCD mobile food pop-up listing was unpublished. Evidence and changes are retained in `data/reviews/`.
+- Price reminder #8 is closed. The workflow waits 90 days after the last closure before creating another reminder, and leaves an existing reminder untouched.
+- The production health check requires a confirmed Firestore server snapshot, records failed request paths without session query strings, and retries once in a fresh browser context. A recovered first failure remains in its JSON report; persistent failures still trigger the existing outage workflow.
+- Dependency updates preserve the existing package major versions. Firebase CLI's `tar` is overridden to 8.1.3 because its declared 7.x dependency has high-severity advisories. This version requires Node 22+, matching CI. Revisit the override when Firebase CLI adopts a patched release. Remaining moderate transitive tool dependencies require separate upstream/compatibility work; do not blindly apply `npm audit fix --force`, which proposes downgrading Firebase CLI.
+- Local reference PDFs and generated screenshots/reports are preserved under ignored `output/`. `.playwright-cli/` is also ignored. Review records and reusable maintenance scripts belong in Git.
 
-**Dependency audit repair (October 1):** the original audit reported 7 high and 18 moderate vulnerable package entries. The high-severity findings are addressed by updating `brace-expansion` and `undici` within their existing major versions and pinning Firestore's nested `@grpc/grpc-js` dependency to patched version `1.14.5` using a scoped npm override. Firebase remains on 12.13.0; no forced SDK downgrade or audit-threshold change is involved. The regenerated lockfile also deduplicates the other gRPC copies onto 1.14.5. The deployment audit now passes locally; 18 moderate findings remain for separate maintenance.
-
-The override is needed because Firestore still declares `~1.9.0`. Keep it until an upstream Firebase release supports a patched gRPC version, then remove it and rerun the audit, rules tests, browser tests, and build. [gRPC security advisory](https://github.com/advisories/GHSA-m9gg-hp2v-232j). `npm run test:check` now starts with the same dependency audit as deployment, and the full matrix also audits dependencies on pull requests, weekly runs, and manual runs. Remaining moderate findings are tracked in [#24](https://github.com/marlanamc/advisor-bulletin/issues/24).
-
-| Issue | Remaining work |
-|---|---|
-| [#12: 20 cards due](https://github.com/marlanamc/advisor-bulletin/issues/12) | All 20 have no verification date. Start with health/housing and eligibility-sensitive resources, then work through five at a time. The live issue is the current checklist. |
-| [#8: price recheck](https://github.com/marlanamc/advisor-bulletin/issues/8) | **Confirmed stale pricing; update these two cards first.** CED now lists $90 general / $145 course-by-course / $195 with GPA; Spanish/Portuguese interpretation is $25 general or $50 course-by-course. WES lists $118–$239 for its four U.S. packages, before delivery and other fees. WES also appears in #12. |
-| [#14: three links to verify](https://github.com/marlanamc/advisor-bulletin/issues/14) | Browser-checked October 1: BHCC's homepage and application page and the Peru consulate page all loaded normally without a certificate interstitial. No link edit indicated. The September 28 scan found zero broken links. The automated issue may repeat the Node certificate-chain warnings. |
-
-GitHub cleanup on October 1: #14 was closed after the browser checks; #8 has a comment with verified price corrections; #12 remains open for its 20 content reviews. The deployment audit blocker is tracked in [#23](https://github.com/marlanamc/advisor-bulletin/issues/23). An automated check succeeding only means the checker ran; it does not clear its findings.
-
-Price sources checked October 1: [CED application fee schedule](https://apply.cedevaluations.com/product/application-form/) and [WES evaluation fees](https://www.wes.org/evaluations/). The live cards still need edits in the advisor portal. Suggested replacement pricing sentences:
-
-- **CED — English:** “Evaluations start at $90. A course-by-course report costs $145, or $195 with a GPA. Spanish and Portuguese document interpretation costs extra: $25 for a general report or $50 for a course-by-course report. Ask your advisor which report you need before paying.”
-- **CED — Spanish:** “Las evaluaciones cuestan desde $90. Un informe curso por curso cuesta $145, o $195 con promedio de calificaciones (GPA). La interpretación de documentos en español o portugués cuesta $25 adicionales para un informe general o $50 para uno curso por curso. Pregunta a tu asesor qué informe necesitas antes de pagar.”
-- **WES — English:** “U.S. evaluation packages cost $118–$239, depending on the report and service. Delivery and other fees are extra. Ask your advisor which report your school or employer accepts before paying.”
-- **WES — Spanish:** “Los paquetes de evaluación para Estados Unidos cuestan entre $118 y $239, según el informe y el servicio. El envío y otros cargos se cobran aparte. Pregunta a tu asesor qué informe acepta tu escuela o empleador antes de pagar.”
+Use Node 22 (the CI version) locally. `playwright.port5174.config.mjs` provides an isolated dev server for tests when port 5173 is already in use.
 
 ## Mobile CSS Improvements
 

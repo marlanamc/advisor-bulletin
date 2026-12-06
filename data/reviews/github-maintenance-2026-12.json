@@ -1,0 +1,48 @@
+{
+  "reviewedOn": "2026-12-05",
+  "repository": "marlanamc/advisor-bulletin",
+  "policy": "Use public online evidence. Remove unsupported details; unpublish resources without substantiated access. No organization-contact follow-up queue.",
+  "appliedResourceUpdates": 36,
+  "reviewedAndRetained": 35,
+  "unpublished": [
+    "East Boston ABCD Mobile Food Pop-Ups"
+  ],
+  "alreadyVerified": [
+    "BCYF Paris Street"
+  ],
+  "readback": "Every changed field matched live Firestore after transaction.",
+  "freshness": {
+    "publishedResources": 96,
+    "due": 0
+  },
+  "issues": [
+    {
+      "number": 8,
+      "state": "open-standing-reminder",
+      "review": "## Prices checked — December 5, 2026\n\nBoth live card descriptions still match the official published fees; no price edit needed.\n\n- [CED pricing](https://cedevaluations.com/pricing/): general $90; course-by-course $145 or $195 with GPA; Spanish/Portuguese interpretation $25 general or $50 course-by-course.\n- [WES U.S. fees](https://www.wes.org/evaluations/): Basic document-by-document $118, course-by-course $186; ICAP $171/$239. Delivery and other fees remain additional.\n\nLeaving this standing price reminder open, as designed by the weekly workflow. The current review is complete.\n\n"
+    },
+    {
+      "number": 12,
+      "state": "closed",
+      "review": "## Review completed — December 5, 2026\n\nRead all 97 resource records directly from Firestore. Applied 35 evidence-backed reviews/corrections and unpublished East Boston ABCD Mobile Food Pop-Ups because its former program page returns 404 and no current pickup schedule was found. BCYF Paris Street was already verified in December after this report was generated.\n\nUpdated English and Spanish descriptions, addresses, hours, links and unsupported service claims as appropriate. Every changed field passed a transaction-based concurrent-edit check and live readback. The fresh content report checks 96 published resources and reports **0 due, 0 never verified, 0 invalid dates**.\n\nPublic-source policy: verify from official sites, public social posts or reliable directories; remove unsupported details and unpublish resources without substantiated current access. No telephone verification queue.\n\nExamples: [ABCD Head Start address](https://bostonabcd.org/location/east-boston-head-start/), [Haiti consulate hours](https://www.cghaitiboston.org/), [Dominican consulate address](https://usa.mirex.gob.do/consular/boston/), [Harbor Area FRC hours and intake](https://www.thehome.org/programs/family-resource-centers/), [BEST job seeker location and eligibility](https://besthtc.org/job-seekers).\n\nFull before/after plan and per-card sources are saved locally as data/reviews/resource-review-2026-12.json; freshness result as data/reviews/resource-freshness-2026-12.json.\n\n"
+    },
+    {
+      "number": 31,
+      "state": "closed",
+      "review": "## Browser verification completed — December 5, 2026\n\nAll four flagged URLs loaded in Playwright without a browser certificate interstitial:\n\n- [La Colaborativa stabilization services](https://la-colaborativa.org/what-we-do/stabilization-services/): loaded the service page.\n- [BHCC homepage](https://www.bhcc.edu/): resolved to the college's Academic Calendar page in this session; no certificate warning.\n- [BHCC Apply Now](https://www.bhcc.edu/futurestudents/applynow/): loaded Apply Now.\n- [Brazil consulate general information](https://www.gov.br/mre/pt-br/consulado-boston/informacoes-gerais): loaded the official page, updated December 4, 2026.\n\nNo broken link established among these four. CI TLS/timeout findings are not grounds to remove these services. This resolves the requested browser review; recurring automated checks may report them again.\n\n"
+    }
+  ],
+  "snapshotWorkflow": "https://github.com/marlanamc/advisor-bulletin/actions/runs/47607271336",
+  "snapshotVerification": {
+    "fields": [
+      "generatedAt",
+      "source",
+      "items"
+    ],
+    "hiddenCardPresent": true,
+    "hiddenCardPublished": false,
+    "headStartAddress": "80 Lexington Street, East Boston, MA 02128",
+    "generatedAt": "2026-12-06T04:15:29.644Z"
+  },
+  "snapshotStatus": "deployed and verified"
+}

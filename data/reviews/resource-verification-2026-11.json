@@ -1,0 +1,767 @@
+[
+  {
+    "id": "0eVYeSFI5mYzoSfBwGnW",
+    "title": "World Education Services (WES)",
+    "before": {
+      "lastVerified": null
+    },
+    "patch": {
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://www.wes.org/evaluations/",
+      "https://www.wes.org/contact-us/"
+    ],
+    "note": "Prices corrected in first batch; official contact page confirms phone and support hours."
+  },
+  {
+    "id": "uegVzotHOvMeJ2fmHVQt",
+    "title": "Center for Educational Documentation",
+    "before": {
+      "address": "PO Box 170116, Boston, MA 02117",
+      "lastVerified": "2026-09"
+    },
+    "patch": {
+      "address": "7718 Wood Hollow Drive, Suite 220, Austin, TX 78731",
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://cedevaluations.com/evaluation-process/",
+      "https://cedevaluations.com/pricing/"
+    ],
+    "note": "Official evaluation-process page lists Austin mailing address; replaces old Boston PO box."
+  },
+  {
+    "id": "1M6B51yR1r2plxoyWkg3",
+    "title": "My Brother's Keeper",
+    "before": {
+      "lastVerified": null
+    },
+    "patch": {
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://www.boston.gov/departments/black-male-advancement/my-brothers-keeper-boston"
+    ],
+    "note": "Official city page confirms ages 8–30, programs, phone and email."
+  },
+  {
+    "id": "Z6nHAJNi8iGKv2TsYreE",
+    "title": "Agencia ALPHA",
+    "before": {
+      "lastVerified": ""
+    },
+    "patch": {
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://www.agenciaalpha.org/contact-us/",
+      "https://www.agenciaalpha.org/legalization-program/"
+    ],
+    "note": "Legal services and East Boston branch address/Thursday-Saturday hours confirmed."
+  },
+  {
+    "id": "5TNjFZWVkLrKsymPAHxO",
+    "title": "Family Preparedness",
+    "before": {
+      "lastVerified": null
+    },
+    "patch": {
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://miracoalition.org/family-preparedness/"
+    ],
+    "note": "Official MIRA page provides multilingual emergency planning packets and legal support referrals."
+  },
+  {
+    "id": "FGVi15mOY87toPVemNgK",
+    "title": "Massachusetts Behavioral Health Help Line",
+    "before": {
+      "lastVerified": ""
+    },
+    "patch": {
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://www.masshelpline.com/"
+    ],
+    "note": "Official site confirms phone/text, 24/7 service, confidentiality, no insurance requirement and interpretation."
+  },
+  {
+    "id": "N71pr8wPfU2aCNHlAcnT",
+    "title": "Health Care For All Massachusetts",
+    "before": {
+      "lastVerified": "2026-08"
+    },
+    "patch": {
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://hcfama.org/hcfas-helpline/"
+    ],
+    "note": "Official HelpLine page confirms services, languages, phone and address."
+  },
+  {
+    "id": "s5IIOgQvt2YoLXfyJZI9",
+    "title": "Mayor’s Health Line",
+    "before": {
+      "lastVerified": "2026-08"
+    },
+    "patch": {
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://www.boston.gov/government/cabinets/boston-public-health-commission/about-health-commission/mayors-health-line"
+    ],
+    "note": "Official city page confirms service, phone and weekday 9am–5pm hours."
+  },
+  {
+    "id": "lTmhiEkakugMzF3ENoeZ",
+    "title": "Project Bread FoodSource Hotline",
+    "before": {
+      "lastVerified": "2026-08"
+    },
+    "patch": {
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://projectbread.org/foodsource-hotline"
+    ],
+    "note": "Official hotline page confirms phone/text, multilingual SNAP assistance and published hours."
+  },
+  {
+    "id": "eWEm0kaRoE5fLCgUEGB4",
+    "title": "Mass 211",
+    "before": {
+      "lastVerified": ""
+    },
+    "patch": {
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://mass211.org/",
+      "https://mass211.org/sites/mass211/files/211ExpandsProgram26%20%28003%29.pdf"
+    ],
+    "note": "Provider 2026 program announcement confirms free multilingual 24/7 information and referral."
+  },
+  {
+    "id": "v1y3hzvIONtX9BLeJ188",
+    "title": "Learn About the HSE Test (DESE)",
+    "before": {
+      "lastVerified": ""
+    },
+    "patch": {
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://www.doe.mass.edu/hse/"
+    ],
+    "note": "DESE confirms GED/HiSET information and combining subtest scores."
+  },
+  {
+    "id": "AFJD1xzk8OBGa5KWD784",
+    "title": "Massachusetts HiSET",
+    "before": {
+      "lastVerified": null
+    },
+    "patch": {
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://hiset.org/massachusetts/"
+    ],
+    "note": "Official Massachusetts HiSET page links the existing login and confirms test registration/scores; no application submitted."
+  },
+  {
+    "id": "fhCnwDwvboYyJAAcyAZg",
+    "title": "East Boston Social Centers",
+    "before": {
+      "lastVerified": null
+    },
+    "patch": {
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://www.ebsocialcenters.org/contact-us/",
+      "https://www.ebsocialcenters.org/active-adults",
+      "https://www.ebsocialcenters.org/"
+    ],
+    "note": "Official program and contact pages confirm family services, 55+ program, address, phone and contact hours."
+  },
+  {
+    "id": "NoCUCweDQzSY3HOtWiRf",
+    "title": "Court Forms Online",
+    "before": {
+      "lastVerified": "2026-08"
+    },
+    "patch": {
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://courtformsonline.org"
+    ],
+    "note": "Browser confirms free Massachusetts guided form preparation and category-based help."
+  },
+  {
+    "id": "5v2i2ZzQJ6dGva2bBQw9",
+    "title": "RAFT (Residential Assistance for Families in Transition)",
+    "before": {
+      "description": "Get up to $7,000 to pay rent you owe, moving costs, or light and gas bills, so you do not lose your home. Apply online or call 2-1-1.",
+      "summaryEs": "Reciba hasta $7,000 para pagar renta atrasada, costos de mudanza o facturas de luz y gas, para no perder su casa. Solicite en línea o llame al 2-1-1.",
+      "lastVerified": "2026-08"
+    },
+    "patch": {
+      "description": "Get up to $7,000 per 12-month period for eligible housing costs, such as overdue rent, moving costs, or utility bills. Income and housing-crisis rules apply. Apply online or call 2-1-1 for information.",
+      "summaryEs": "Reciba hasta $7,000 por cada período de 12 meses para gastos de vivienda elegibles, como renta atrasada, mudanza o servicios públicos. Hay requisitos de ingresos y de crisis de vivienda. Solicite en línea o llame al 2-1-1 para información.",
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://www.mass.gov/how-to/apply-for-raft-emergency-help-for-housing-costs"
+    ],
+    "note": "Official state page opened in browser confirms cap and eligible costs; clarify 12-month limit."
+  },
+  {
+    "id": "tzZSsuElGbd1jNgnEsWN",
+    "title": "Massachusetts Rental Voucher Program (MRVP)",
+    "before": {
+      "lastVerified": "2026-08"
+    },
+    "patch": {
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://www.mass.gov/how-to/apply-for-the-massachusetts-rental-voucher-program-mrvp",
+      "https://www.mass.gov/doc/mrvp-faq/download",
+      "https://housingapplication.mass.gov/"
+    ],
+    "note": "Official application page and state FAQ confirm income-based rent and no immigration-status verification; CHAMP link corrected."
+  },
+  {
+    "id": "NUCy4trgIRW9XKpXg482",
+    "title": "MBTA Reduced Fare (Income-Eligible)",
+    "before": {
+      "description": "Pay about half price on the T and bus if you're 18-64 and have SNAP, MassHealth, or other state help. ABCD can help you sign up.",
+      "summaryEs": "Pague casi la mitad del precio en el T y el autobús si tiene 18-64 años y recibe SNAP, MassHealth u otra ayuda estatal. ABCD le puede ayudar a inscribirse.",
+      "lastVerified": ""
+    },
+    "patch": {
+      "description": "Massachusetts residents ages 18–64 enrolled in an approved assistance program, such as SNAP or certain MassHealth plans, may qualify for roughly half-price fares. ABCD can help you apply. Check the approved-program list before applying.",
+      "summaryEs": "Los residentes de Massachusetts de 18 a 64 años inscritos en un programa aprobado, como SNAP o ciertos planes de MassHealth, pueden calificar para tarifas de aproximadamente la mitad del precio. ABCD ayuda con la solicitud. Consulte la lista de programas aprobados antes de solicitar.",
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://www.mbta.com/fares/reduced/income-eligible",
+      "https://bostonabcd.org/service/mbta/"
+    ],
+    "note": "MBTA browser page and ABCD confirm ages, discounts and application support. Clarify approved assistance programs."
+  },
+  {
+    "id": "6yofpUiJxpWMgaltCe7n",
+    "title": "HomeBASE",
+    "before": {
+      "description": "HomeBASE helps families who are homeless or at risk of losing their home. It can help pay for housing and other costs to help your family find and keep a home.",
+      "summaryEs": "HomeBASE ayuda a familias que no tienen vivienda o están en riesgo de perderla. Puede ayudar a pagar la vivienda y otros gastos para que su familia pueda encontrar y mantener un hogar.",
+      "lastVerified": "2026-08"
+    },
+    "patch": {
+      "description": "HomeBASE helps families found eligible for Emergency Assistance (EA) Family Shelter move into stable housing. It may help with rent, moving costs, and other housing expenses. A shelter or diversion case worker checks eligibility and helps you apply.",
+      "summaryEs": "HomeBASE ayuda a las familias elegibles para el refugio familiar de Asistencia de Emergencia (EA) a conseguir vivienda estable. Puede ayudar con renta, mudanza y otros gastos de vivienda. Un trabajador del refugio o del programa de desvío verifica la elegibilidad y ayuda con la solicitud.",
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://www.mass.gov/info-details/homebase"
+    ],
+    "note": "Browser state page confirms EA shelter eligibility is required; replace overly broad eligibility claim."
+  },
+  {
+    "id": "Wr5OxhlYHI2AVqLSbjDa",
+    "title": "Help Paying for College (OSFA)",
+    "before": {
+      "description": "Community college is now free for Massachusetts residents. If you finished high school or your HSE in Massachusetts, you qualify no matter your immigration status.",
+      "summaryEs": "El community college ahora es gratis para residentes de Massachusetts. Si terminó la secundaria o su HSE en Massachusetts, califica sin importar su estado migratorio.",
+      "lastVerified": ""
+    },
+    "patch": {
+      "description": "MassEducate can cover community college tuition and fees for eligible Massachusetts students who do not have a bachelor’s degree. Residency, enrollment, and financial-aid requirements apply. Complete FAFSA or, if eligible, MASFA. Ask the college’s financial-aid office to check your eligibility, including options for undocumented students.",
+      "summaryEs": "MassEducate puede cubrir matrícula y cuotas del community college para estudiantes elegibles de Massachusetts que no tienen una licenciatura. Hay requisitos de residencia, inscripción y ayuda financiera. Complete FAFSA o, si es elegible, MASFA. Pida a la oficina de ayuda financiera que revise su elegibilidad, incluidas opciones para estudiantes indocumentados.",
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://www.mass.edu/osfa/programs/masseducate.asp"
+    ],
+    "note": "Official eligibility rules require more than MA graduation; remove automatic-qualification promise."
+  },
+  {
+    "id": "esQ9KOR0Bicmf6eqLF8o",
+    "title": "EBNHC Women, Infants & Children (WIC)",
+    "before": {
+      "description": "Get free healthy food and feeding help for pregnant women, new moms, and kids under 5. Already have MassHealth or SNAP? You already qualify.",
+      "summaryEs": "Consiga comida saludable gratis y ayuda para alimentar a mujeres embarazadas, mamás nuevas y niños menores de 5 años. ¿Ya tiene MassHealth o SNAP? Ya califica.",
+      "hours": "Monday 10am-6pm; Tuesday 9am-6pm; Wednesday 9am-5pm; Thursday 9am-5pm; Friday 9am-3:45pm; Saturday 9am-1pm",
+      "hoursEs": null,
+      "lastVerified": "2026-08",
+      "highlights": "For pregnant women and young kids, Already qualify with MassHealth or SNAP, Get food help",
+      "services": [
+        "For pregnant women and young kids",
+        "Already qualify with MassHealth or SNAP",
+        "Get food help"
+      ],
+      "serviceChips": [
+        "For pregnant women and young kids",
+        "Already qualify with MassHealth or SNAP",
+        "Get food help"
+      ]
+    },
+    "patch": {
+      "description": "Get healthy food and nutrition support for eligible pregnant or breastfeeding people, new parents, and children under 5. MassHealth or SNAP can meet the income requirement; other WIC requirements still apply. Call to ask about eligibility and appointments.",
+      "summaryEs": "Reciba alimentos saludables y apoyo de nutrición para personas embarazadas o que amamantan, madres recientes y niños menores de 5 años que sean elegibles. MassHealth o SNAP pueden cumplir el requisito de ingresos; también hay otros requisitos de WIC. Llame para consultar elegibilidad y citas.",
+      "hours": "Monday 10am-6pm; Tuesday 9am-6pm; Wednesday-Thursday 9am-5pm; Friday 9am-3:45pm",
+      "hoursEs": "Lunes 10am-6pm; martes 9am-6pm; miércoles-jueves 9am-5pm; viernes 9am-3:45pm",
+      "lastVerified": "2026-11",
+      "highlights": "For pregnant women and young kids, Get food help",
+      "services": [
+        "For pregnant women and young kids",
+        "Get food help"
+      ],
+      "serviceChips": [
+        "For pregnant women and young kids",
+        "Get food help"
+      ]
+    },
+    "sources": [
+      "https://www.ebnhc.org/en/care-and-services/programs/wic/"
+    ],
+    "note": "Provider lists Monday–Friday hours only and automatic income eligibility, not automatic program eligibility."
+  },
+  {
+    "id": "fjkODcHh2e36UWlTkCpD",
+    "title": "Central Community Church (Food Pantry)",
+    "before": {
+      "description": "Get free fresh produce and food bags on Mondays. You can also make an appointment for emergency food help.",
+      "summaryEs": "Consiga frutas, verduras y bolsas de comida gratis los lunes. También puede hacer una cita para recibir ayuda de comida de emergencia.",
+      "hours": "Monday 1pm until food runs out",
+      "hoursEs": null,
+      "lastVerified": "2026-08",
+      "highlights": "Get fresh produce, Get emergency food, Get food help",
+      "services": [
+        "Get fresh produce",
+        "Get emergency food",
+        "Get food help"
+      ],
+      "serviceChips": [
+        "Get fresh produce",
+        "Get emergency food",
+        "Get food help"
+      ]
+    },
+    "patch": {
+      "description": "Get free produce and food on Mondays, except holidays, at 1pm until food runs out. Arrive early. No preregistration or ID is required. Distribution is outdoors, so dress for the weather.",
+      "summaryEs": "Reciba frutas, verduras y alimentos gratis los lunes, excepto feriados, a la 1pm hasta que se agoten. Llegue temprano. No necesita inscripción previa ni identificación. La distribución es al aire libre; vístase según el clima.",
+      "hours": "Monday 1pm until food runs out; except holidays",
+      "hoursEs": "Lunes 1pm hasta agotar los alimentos; excepto feriados",
+      "lastVerified": "2026-11",
+      "highlights": "Get fresh produce, Get food help",
+      "services": [
+        "Get fresh produce",
+        "Get food help"
+      ],
+      "serviceChips": [
+        "Get fresh produce",
+        "Get food help"
+      ]
+    },
+    "sources": [
+      "https://www.bostonccc.org/more-about-the-food-pantry.html"
+    ],
+    "note": "Official pantry page confirms Monday 1pm, holiday exceptions, no preregistration/ID. Emergency-appointment claim not supported; replace with current intake instructions."
+  },
+  {
+    "id": "adVC7hL5kgoIwEqrZlTP",
+    "title": "Community Healing Response Network",
+    "before": {
+      "url": "https://www.boston.gov/government/cabinets/boston-public-health-commission/violence-prevention/neighborhood-trauma-team-network",
+      "description": "Get free, private support if you or your family have been hurt by community violence. Someone answers the line every day of the year.",
+      "summaryEs": "Reciba apoyo privado y gratuito si usted o su familia han sufrido por la violencia comunitaria. Contestan la línea todos los días del año.",
+      "hours": "Call anytime, 7 days a week",
+      "hoursEs": null,
+      "lastVerified": "2026-08",
+      "eventLink": "https://www.boston.gov/government/cabinets/boston-public-health-commission/violence-prevention/neighborhood-trauma-team-network"
+    },
+    "patch": {
+      "url": "https://www.boston.gov/departments/boston-public-health-commission/community-healing-response-network",
+      "description": "Get free, confidential support after community violence. Call daily from 7am to midnight. Outside those hours, leave a voicemail; staff respond the next morning.",
+      "summaryEs": "Reciba apoyo gratis y confidencial después de violencia comunitaria. Llame todos los días de 7am a medianoche. Fuera de ese horario, deje un mensaje de voz; el personal responde la mañana siguiente.",
+      "hours": "Daily 7am-midnight; overnight voicemail",
+      "hoursEs": "Todos los días 7am-medianoche; mensaje de voz durante la madrugada",
+      "lastVerified": "2026-11",
+      "eventLink": "https://www.boston.gov/departments/boston-public-health-commission/community-healing-response-network"
+    },
+    "sources": [
+      "https://www.boston.gov/departments/boston-public-health-commission/community-healing-response-network"
+    ],
+    "note": "Official city page lists 7am–midnight staffed hours and overnight voicemail."
+  },
+  {
+    "id": "c1CzwnEaMjgyo6VVUB2k",
+    "title": "Rian Immigrant Center",
+    "before": {
+      "address": "One State St, Suite 800, Boston, MA 02109",
+      "description": "Get free help with citizenship and immigration papers. They have a free citizenship clinic every Wednesday morning. They help people from every country, not only Ireland.",
+      "summaryEs": "Reciba ayuda gratuita con la ciudadanía y papeles de inmigración. Tienen una clínica de ciudadanía gratis todos los miércoles por la mañana. Ayudan a personas de todos los países, no solo de Irlanda.",
+      "hoursRows": [
+        {
+          "day": "Wednesday: Free citizenship clinic",
+          "time": "10am-1pm"
+        }
+      ],
+      "highlights": "Free citizenship clinic, Apply for citizenship",
+      "services": [
+        "Free citizenship clinic",
+        "Apply for citizenship"
+      ],
+      "serviceChips": [
+        "Free citizenship clinic",
+        "Apply for citizenship"
+      ],
+      "lastVerified": ""
+    },
+    "patch": {
+      "address": "89 South Street, Suite 406, Boston, MA 02111",
+      "description": "Get a free immigration legal consultation. Call 617-542-7654, extension 176, and leave a message to request a phone consultation or information about library clinics. They help people from many countries. Full legal representation is free or low cost depending on the case.",
+      "summaryEs": "Reciba una consulta legal de inmigración gratis. Llame al 617-542-7654, extensión 176, y deje un mensaje para solicitar una consulta telefónica o información sobre clínicas en bibliotecas. Ayudan a personas de muchos países. La representación legal completa es gratis o de bajo costo según el caso.",
+      "hoursRows": [],
+      "highlights": "Get immigration help, Apply for citizenship",
+      "services": [
+        "Get immigration help",
+        "Apply for citizenship"
+      ],
+      "serviceChips": [
+        "Get immigration help",
+        "Apply for citizenship"
+      ],
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://www.riancenter.org/consultations/",
+      "https://www.riancenter.org/what/immigration-legal-services/"
+    ],
+    "note": "Replace old address and Wednesday clinic with current phone intake and library-clinic instructions; representation may have a fee."
+  },
+  {
+    "id": "nnaMculsnndTpOWtnqF6",
+    "title": "MassLINKS Free Online Classes",
+    "before": {
+      "description": "Take free classes online to study English or get ready for the HSE test. You can study at home and at your own speed.",
+      "summaryEs": "Tome clases gratis en línea para estudiar inglés o prepararse para el examen HSE. Puede estudiar en casa y a su propio ritmo.",
+      "lastVerified": ""
+    },
+    "patch": {
+      "description": "Take free live online English or GED/HiSET preparation classes for eligible adults in Massachusetts. Classes meet on Mondays and Wednesdays or Tuesdays and Thursdays. Apply online to find the right class and schedule.",
+      "summaryEs": "Tome clases gratis en línea, en vivo, de inglés o preparación para GED/HiSET para adultos elegibles de Massachusetts. Las clases se reúnen los lunes y miércoles o martes y jueves. Solicite en línea para encontrar la clase y el horario adecuados.",
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://www.masslinks.org/"
+    ],
+    "note": "Official site describes live classes on scheduled days, not entirely self-paced learning."
+  },
+  {
+    "id": "20nEfN1q1rjMstkDtizM",
+    "title": "Maverick Landing Community Services",
+    "before": {
+      "phone": "617-569-5240",
+      "lastVerified": "2026-08"
+    },
+    "patch": {
+      "phone": "617-569-5146",
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://mlcsboston.org/housing-and-support-services"
+    ],
+    "note": "Official housing service page confirms community access and current office phone; replace old number."
+  },
+  {
+    "id": "yHcQps4ebiQYp1LCQ3ho",
+    "title": "City Life/Vida Urbana",
+    "before": {
+      "description": "Join other renters to fight eviction and rent increases. They meet every week in East Boston on Wednesdays and in Jamaica Plain on Tuesdays, in English and Spanish.",
+      "summaryEs": "Únase a otros inquilinos para luchar contra el desalojo y los aumentos de renta. Se reúnen cada semana en East Boston los miércoles y en Jamaica Plain los martes, en inglés y español.",
+      "hours": "East Boston meeting Wednesday 6:30pm-8pm; Jamaica Plain meeting Tuesday 6:30pm-8pm",
+      "hoursEs": null,
+      "lastVerified": "2026-08"
+    },
+    "patch": {
+      "description": "Join other renters working to prevent eviction and displacement. English meetings are Tuesdays at 6:30pm at 284 Amory Street, Jamaica Plain. Spanish meetings are Wednesdays at 6:30pm at 28 Paris Street, East Boston, unless announced otherwise. Call for individual housing support.",
+      "summaryEs": "Únase a otros inquilinos para prevenir desalojos y desplazamiento. Las reuniones en inglés son los martes a las 6:30pm en 284 Amory Street, Jamaica Plain. En español, los miércoles a las 6:30pm en 28 Paris Street, East Boston, salvo aviso. Llame para apoyo individual de vivienda.",
+      "hours": "Tuesday 6:30pm: Jamaica Plain (English); Wednesday 6:30pm: East Boston (Spanish)",
+      "hoursEs": "Martes 6:30pm: Jamaica Plain (inglés); miércoles 6:30pm: East Boston (español)",
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://www.clvu.org/meeting_info"
+    ],
+    "note": "Official meeting page confirms start times, locations and separate English/Spanish meetings; end times not published."
+  },
+  {
+    "id": "kw2XSXtjJITiQLwFtFGn",
+    "title": "Mayor’s Office of Housing – Office of Housing Stability",
+    "before": {
+      "address": "12 Channel Street, 9th Floor, Boston, MA 02210",
+      "description": "Get help to stop an eviction and stay in your home. They have free legal clinics most Tuesdays and can connect you with a volunteer lawyer.",
+      "summaryEs": "Reciba ayuda para detener un desalojo y quedarse en su casa. Tienen consultas legales gratuitas casi todos los martes y lo conectan con un abogado voluntario.",
+      "hoursRows": [
+        {
+          "day": "Monday-Friday",
+          "time": "9am-5pm"
+        },
+        {
+          "day": "Tuesday: Legal Clinic",
+          "time": "5:30pm-7pm"
+        }
+      ],
+      "lastVerified": "2026-08",
+      "highlights": "Get eviction help, Talk to a housing lawyer",
+      "services": [
+        "Get eviction help",
+        "Talk to a housing lawyer"
+      ],
+      "serviceChips": [
+        "Get eviction help",
+        "Talk to a housing lawyer"
+      ]
+    },
+    "patch": {
+      "address": "26 Court Street, Boston, MA 02108",
+      "description": "Get help with eviction and housing problems. Call the Office of Housing Stability for advice and connections to legal and financial resources. Staff are available Monday-Friday, 9am-5pm.",
+      "summaryEs": "Reciba ayuda con desalojos y problemas de vivienda. Llame a la Oficina de Estabilidad de Vivienda para orientación y conexiones con recursos legales y financieros. El personal atiende de lunes a viernes, 9am-5pm.",
+      "hoursRows": [
+        {
+          "day": "Monday-Friday",
+          "time": "9am-5pm"
+        }
+      ],
+      "lastVerified": "2026-11",
+      "highlights": "Get eviction help, Find legal help",
+      "services": [
+        "Get eviction help",
+        "Find legal help"
+      ],
+      "serviceChips": [
+        "Get eviction help",
+        "Find legal help"
+      ]
+    },
+    "sources": [
+      "https://www.boston.gov/departments/housing/office-housing-stability"
+    ],
+    "note": "Official city page gives new address and weekday help; remove unsupported recurring Tuesday clinic row."
+  },
+  {
+    "id": "h0qazDzNhQd0uaPFjAMJ",
+    "title": "Boston Public Library - East Boston",
+    "before": {
+      "phone": "617-859-2446",
+      "description": "Use computers, wifi, and printing for free. They also have free English conversation groups where you can practice speaking. You do not need papers or money to join.",
+      "summaryEs": "Use computadoras, wifi e impresión gratis. También tienen grupos gratuitos de conversación en inglés donde puede practicar. No necesita papeles ni dinero para participar.",
+      "lastVerified": ""
+    },
+    "patch": {
+      "phone": "617-569-0271",
+      "description": "Use free computers and Wi-Fi, and ask staff about printing. A limited free printing allowance is available; extra pages cost money. Free English conversation groups help you practice speaking. Check the current schedule and registration rules with library staff.",
+      "summaryEs": "Use computadoras y Wi-Fi gratis y pregunte por la impresión. Hay una cantidad limitada de impresión gratuita; las páginas adicionales tienen costo. Los grupos gratuitos de conversación en inglés ayudan a practicar. Consulte al personal sobre horarios e inscripción.",
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://www.bpl.org/locations/east-boston/",
+      "https://www.bpl.org/printing/",
+      "https://www.bpl.org/ell/"
+    ],
+    "note": "Branch hours confirmed. Replace literacy-office phone with branch number and clarify printing allowance and group registration."
+  },
+  {
+    "id": "e8ZdCGj1ws7PIWJQpfLJ",
+    "title": "Neighborhood of Affordable Housing (NOAH)",
+    "before": {
+      "description": "Get help finding low-cost housing and buying a home. They also have free English classes at night and programs for young people.",
+      "summaryEs": "Reciba ayuda para encontrar vivienda de bajo costo y comprar una casa. También tienen clases de inglés gratis por la noche y programas para jóvenes."
+    },
+    "patch": {
+      "description": "Get help finding affordable housing and buying a home. NOAH also offers youth programs and English classes. The website lists English classes at $20 per cycle; ask about current schedules and registration.",
+      "summaryEs": "Reciba ayuda para encontrar vivienda asequible y comprar una casa. NOAH también ofrece programas para jóvenes y clases de inglés. El sitio indica $20 por ciclo de inglés; consulte horarios e inscripción actuales."
+    },
+    "sources": [
+      "https://noahcdc.org/education-leadership",
+      "https://noahcdc.org/contact"
+    ],
+    "note": "Official education page lists English classes at $20 per cycle; remove free claim. Office hours still need direct confirmation."
+  },
+  {
+    "id": "oFe0iexVA1riSpg1zG2D",
+    "title": "MIRA Coalition",
+    "before": {
+      "address": "105 Chauncy St, Suite 901, Boston, MA 02111",
+      "phone": "617-350-5480",
+      "description": "Call the free helpline for information about immigration. They also hold free workshops to help you fill out citizenship forms.",
+      "summaryEs": "Llame a la línea de ayuda gratuita para recibir orientación sobre inmigración. También organizan talleres gratuitos para ayudarle a llenar formularios de ciudadanía."
+    },
+    "patch": {
+      "address": "69 Canal St, 3rd Floor, Boston, MA 02114",
+      "phone": "508-293-1871",
+      "description": "Get immigration information and referrals through MIRA’s non-emergency helpline. Leave a voicemail or schedule a callback; staff aim to respond within three business days. The helpline does not provide individual legal advice or representation. Ask MIRA about citizenship assistance.",
+      "summaryEs": "Obtenga información y referencias de inmigración por la línea de MIRA, que no es de emergencias. Deje un mensaje o programe una llamada; intentan responder en tres días hábiles. La línea no da asesoría legal individual ni representación. Pregunte por ayuda con ciudadanía."
+    },
+    "sources": [
+      "https://miracoalition.org/resources/immigration-helpline/"
+    ],
+    "note": "Official helpline page lists new office address and dedicated callback number; citizenship workshop availability remains to confirm."
+  },
+  {
+    "id": "GYzJeniWH0opHwWchmUw",
+    "title": "Eastie Farm",
+    "before": {
+      "hoursRows": [
+        {
+          "day": "Wednesday",
+          "time": "3:00pm-5:00pm"
+        },
+        {
+          "day": "Thursday",
+          "time": "2:00pm-6:00pm"
+        },
+        {
+          "day": "Friday",
+          "time": "10:00am-2:00pm"
+        }
+      ]
+    },
+    "patch": {
+      "hoursRows": []
+    },
+    "sources": [
+      "https://eastiefarm.com/food/"
+    ],
+    "note": "Listed hours exactly match Mutual Aid Eastie, not the farm. Official food page lists seasonal distributions and update channel; current SNAP/HIP acceptance and phone still need confirmation."
+  },
+  {
+    "id": "JQwr3MbZChtEjReg1Qyb",
+    "title": "Mayor's Office for Immigrant Advancement (MOIA)",
+    "before": {
+      "description": "Get free legal advice from immigration lawyers by phone. They also help you apply for U.S. citizenship.",
+      "summaryEs": "Reciba asesoría legal gratuita de abogados de inmigración por teléfono. También le ayudan a solicitar la ciudadanía estadounidense.",
+      "highlights": "Talk to an immigration lawyer, Apply for citizenship",
+      "serviceChips": [
+        "Talk to an immigration lawyer",
+        "Apply for citizenship"
+      ],
+      "services": [
+        "Talk to an immigration lawyer",
+        "Apply for citizenship"
+      ],
+      "lastVerified": "2026-08"
+    },
+    "patch": {
+      "description": "Request a free, one-time immigration consultation by phone. Appointments are required for the first and third Wednesdays, noon–3pm. Call to register. Lawyers provide advice and information, not representation. Interpretation is available.",
+      "summaryEs": "Solicite una consulta única y gratuita de inmigración por teléfono. Se requiere cita para el primer y tercer miércoles, de 12pm a 3pm. Llame para inscribirse. Los abogados dan orientación e información, no representación. Hay interpretación disponible.",
+      "highlights": "Talk to an immigration lawyer",
+      "serviceChips": [
+        "Talk to an immigration lawyer"
+      ],
+      "services": [
+        "Talk to an immigration lawyer"
+      ],
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://www.boston.gov/departments/immigrant-advancement/free-immigration-consultations"
+    ],
+    "note": "Official city page confirms appointment-only phone advice and no representation."
+  },
+  {
+    "id": "bIdUAEAN2wXjJxFmi7Ut",
+    "title": "Mutual Aid Eastie",
+    "before": {
+      "lastVerified": null
+    },
+    "patch": {
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://mutualaideastie.org/",
+      "https://mutualaideastie.org/what-we-do/"
+    ],
+    "note": "Provider homepage and program page confirm contact, office hours, food support and childcare licensing assistance."
+  },
+  {
+    "id": "aql8YOrvxHJErHNBi0z0",
+    "title": "Lawyers for Civil Rights",
+    "before": {
+      "address": "61 Batterymarch Street, Floor 5, Boston, MA 02110"
+    },
+    "patch": {
+      "address": "141 Tremont Street, 2nd Floor, Boston, MA 02111"
+    },
+    "sources": [
+      "https://lawyersforcivilrights.org/"
+    ],
+    "note": "Correct office address from official homepage. Current small-business workshop availability still needs confirmation."
+  },
+  {
+    "id": "z8etC01nAXNPcZ0wuHo0",
+    "title": "Greater Boston Legal Services",
+    "before": {
+      "description": "Free lawyers for problems with housing, work, family, and immigration. This is for low-income families. Call between 9:30am and 12:30pm. They cannot take every case.",
+      "summaryEs": "Abogados gratis para problemas de vivienda, trabajo, familia e inmigración. Es para familias de bajos ingresos. Llame entre las 9:30am y las 12:30pm. No pueden tomar todos los casos.",
+      "lastVerified": "2026-08"
+    },
+    "patch": {
+      "description": "Free legal help for low-income people with housing, work, family, and immigration problems. General phone intake is Monday-Friday, 9:30am-12:30pm. For housing matters other than shelter, call 617-603-1807, Monday-Friday, 9am-5pm. They cannot take every case.",
+      "summaryEs": "Ayuda legal gratis para personas de bajos ingresos con problemas de vivienda, trabajo, familia e inmigración. La admisión telefónica general es de lunes a viernes, 9:30am-12:30pm. Para vivienda, excepto asuntos de refugio, llame al 617-603-1807, de lunes a viernes, 9am-5pm. No pueden aceptar todos los casos.",
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://www.gbls.org/get-legal-help",
+      "https://www.gbls.org/about-us/locations-and-directions",
+      "https://www.gbls.org/about-us/locations-and-directions"
+    ],
+    "note": "Published intake instructions confirm a separate housing phone and hours; add exception in both languages."
+  },
+  {
+    "id": "zLiCrfxgtMGs80hPA6Ey",
+    "title": "SafeLink Domestic Violence Hotline",
+    "before": {
+      "description": "Call anytime if someone at home hurts or scares you. It's free, private, and anonymous, no name needed. They speak Spanish and many other languages.",
+      "summaryEs": "Llame en cualquier momento si alguien en su casa le hace daño o le da miedo. Es gratis, privado y anónimo, no necesita dar su nombre. Hablan español y muchos otros idiomas.",
+      "lastVerified": ""
+    },
+    "patch": {
+      "description": "Call anytime if someone at home hurts or scares you. This free, confidential hotline offers support, safety planning, and referrals. Advocates speak English and Spanish, with interpretation available in many other languages.",
+      "summaryEs": "Llame en cualquier momento si alguien en su casa le hace daño o le da miedo. Esta línea gratis y confidencial ofrece apoyo, planificación de seguridad y referencias. Atienden en inglés y español, con interpretación en muchos otros idiomas.",
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://casamyrna.org/get-support/safelink/"
+    ],
+    "note": "Operator confirms free 24/7 confidential support and interpretation. Use published privacy wording."
+  },
+  {
+    "id": "rSncRxrz2yhcy4Rs4zfO",
+    "title": "Metro Housing Boston",
+    "before": {
+      "hours": "",
+      "hoursEs": null,
+      "lastVerified": ""
+    },
+    "patch": {
+      "hours": "Resource line: Monday-Thursday 9am-1pm; appointments strongly encouraged for in-person help",
+      "hoursEs": "Línea de recursos: lunes-jueves 9am-1pm; se recomienda hacer cita para ayuda en persona",
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://www.metrohousingboston.org/about/contact-us/",
+      "https://mhbportal.org/"
+    ],
+    "note": "Provider contact page confirms resource-line phone, RAFT help and appointments; provider portal confirms address."
+  }
+]

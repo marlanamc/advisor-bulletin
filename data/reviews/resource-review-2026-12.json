@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "FdXxAGjLxT1AjhqycvTB",
+    "title": "East Boston ABCD Mobile Food Pop‑Ups",
+    "before": {
+      "address": "East Boston",
+      "services": [
+        "Mobile food truck",
+        "Get food help"
+      ],
+      "summaryEs": "Contacte a East Boston APAC para preguntar si actualmente hay distribuciones de alimentos, dónde se realizan y cuáles son los requisitos. Confirme fecha y lugar antes de viajar.",
+      "hours": "",
+      "actionLinks": [],
+      "lastVerified": "2026-08",
+      "description": "Contact East Boston APAC to ask whether food pop-ups are currently available, where they take place, and what eligibility rules apply. Confirm the date and location before traveling.",
+      "isPublished": true,
+      "isActive": true,
+      "phone": "617-567-8857",
+      "url": "https://bostonabcd.org/service_categories/food/",
+      "hoursEs": null,
+      "hoursRows": null
+    },
+    "patch": {
+      "isPublished": false
+    },
+    "sources": [
+      "https://bostonabcd.org/foodpopups",
+      "https://bostonabcd.org/service_categories/food/",
+      "https://bostonabcd.org/location/east-boston-apac/"
+    ],
+    "note": "Unpublish: former program page redirects to 404; current food/APAC pages do not provide a usable pop-up schedule. Older flyers do not establish current access. User requested hiding unsubstantiated resources instead of telephone follow-up.",
+    "reviewedOn": "2026-12-05"
+  },
+  {
+    "id": "4qji3w2pVDIy4stHJt7T",
+    "title": "Boston ElderINFO (Ethos)",
+    "before": {
+      "address": "89 South St, Boston, MA 02111",
+      "services": [
+        "Find help for an older adult",
+        "Get help with care at home"
+      ],
+      "summaryEs": "Reciba ayuda para encontrar servicios para adultos mayores, como cuidado en el hogar, comidas, transporte y otros apoyos. Llame para hablar con alguien sobre los servicios para los que usted o un familiar mayor puede calificar. Hay ayuda en varios idiomas.",
+      "hours": "Monday-Friday 9am-5pm",
+      "actionLinks": [],
+      "lastVerified": "2026-08",
+      "description": "Get help finding services for older adults, including home care, meals, transportation, and other support. Call to talk with someone about what you or an older family member may qualify for. Help is available in many languages.",
+      "isPublished": true,
+      "isActive": true,
+      "phone": "617-292-6211",
+      "url": "https://www.ethocare.org/resources/boston-elderinfo/",
+      "hoursEs": null,
+      "hoursRows": null
+    },
+    "patch": {
+      "lastVerified": "2026-12"
+    },
+    "sources": [
+      "https://www.ethocare.org/resources/boston-elderinfo/",
+      "https://beta.elderinfo.org/pages/neighborhoods.aspx"
+    ],
+    "note": "Service, languages, contact and office hours corroborated.",
+    "reviewedOn": "2026-12-05"
+  },
+  {
+    "id": "6JdhXrCbfJM4dbc6lfJu",
+    "title": "Ollie Diaper Depot",
+    "before": {
+      "address": "1187 Columbia Rd, Boston, MA 02127",
+      "services": [
+        "Get diapers",
+        "Get baby supplies"
+      ],
+      "summaryEs": "Consiga pañales y toallitas gratis una vez al mes. Debe registrarse en línea cada mes para guardar su lugar. El registro abre la última semana del mes anterior.",
+      "hours": "2nd Wednesday 10am-1pm and 4th Wednesday 3pm-6pm",
+      "actionLinks": [
+        {
+          "labelEn": "Sign up for diapers",
+          "labelEs": "Inscríbase para recibir pañales",
+          "url": "https://forms.gle/rW4fFvN6pcLXx6LP9",
+          "pdfUrl": ""
+        }
+      ],
+      "lastVerified": "2026-08",
+      "description": "Get free diapers and wipes once a month. You must sign up online each month to save your spot. Sign-up opens the last week of the month before.",
+      "isPublished": true,
+      "isActive": true,
+      "phone": "617-268-1619",
+      "url": "https://sbnh.org/ollie-diaper-depot",
+      "hoursEs": null,
+      "hoursRows": null
+    },
+    "patch": {
+      "lastVerified": "2026-12"
+    },
+    "sources": [
+      "https://sbnh.org/ollie-diaper-depot"
+    ],
+    "note": "Browser confirms monthly registration, one visit, both Wednesday windows, address and contact.",
+    "reviewedOn": "2026-12-05"
+  },
+  {
+    "id": "7JJfDHjpcnpksXd4WeCi",
+    "title": "East Boston Head Start",
+    "before": {
+      "address": "130 Condor St, East Boston, MA 02128",
+      "services": [
+        "Find preschool",
+        "Find childcare"
+      ],
+      "summaryEs": "Consiga preescolar, cuidado de niños y comidas gratis para niños de 3 a 5 años, más ayuda para los padres. Gratis para familias que califican, así que llame para preguntar.",
+      "hours": "",
+      "actionLinks": [
+        {
+          "labelEn": "Fill out Head Start pre-registration",
+          "labelEs": "Complete la preinscripción de Head Start",
+          "url": "https://bostonabcd.org/head-start-pre-registration/"
+        }
+      ],
+      "lastVerified": "2026-08",
+      "description": "Get free preschool, childcare, and meals for children ages 3-5, plus help for parents. Free for families who qualify, so call to check.",
+      "isPublished": true,
+      "isActive": true,
+      "phone": "617-567-8855",
+      "url": "https://bostonabcd.org/location/east-boston-head-start/",
+      "hoursEs": null,
+      "hoursRows": null
+    },
+    "patch": {
+      "description": "Find Head Start and early childhood services in East Boston. Use the ABCD program website to review eligibility and pre-register.",
+      "summaryEs": "Encuentre Head Start y servicios para la primera infancia en East Boston. Use el sitio de ABCD para revisar los requisitos y preinscribirse.",
+      "address": "80 Lexington Street, East Boston, MA 02128",
+      "lastVerified": "2026-12"
+    },
+    "sources": [
+      "https://bostonabcd.org/location/east-boston-head-start/"
+    ],
+    "note": "Official location page lists 80 Lexington Street; remove unsupported specific age/meal claims pending program-specific enrollment information.",
+    "reviewedOn": "2026-12-05"
+  },
+  {
+    "id": "9uBbhgwh5IMrGoq7DSDB",
+    "title": "YMCA Grocery Bag Distribution",
+    "before": {
+      "address": "",
+      "services": [
+        "Get groceries",
+        "No appointment needed",
+        "Get food help"
+      ],
+      "summaryEs": "Obtén bolsas de alimentos gratis en los sitios de distribución del YMCA en East Boston. Hay varios lugares y horarios disponibles durante la semana.",
+      "hours": "",
+      "actionLinks": [
+        {
+          "labelEn": "See all locations",
+          "labelEs": "See full site list",
+          "url": "https://ymcaboston.org/wp-content/uploads/2026/04/YMCA-of-Greater-Boston-Grocery-Bag-Distribution-Program.pdf",
+          "pdfUrl": ""
+        }
+      ],
+      "lastVerified": "2026-08",
+      "description": "Get free grocery bags at YMCA distribution sites in East Boston. Several locations and times are available each week.",
+      "isPublished": true,
+      "isActive": true,
+      "phone": "617-569-9622",
+      "url": "https://ymcaboston.org/eastboston/",
+      "highlights": "Get groceries, No appointment needed, Get food help",
+      "serviceChips": [
+        "Get groceries",
+        "No appointment needed",
+        "Get food help"
+      ],
+      "hoursEs": null,
+      "hoursRows": [
+        {
+          "day": "Revival Church, 965 Bennington St: Tuesday",
+          "time": "9am-10am"
+        },
+        {
+          "day": "Church Faro de Luz, 282 Meridian St: every other Tuesday",
+          "time": "12pm-1pm"
+        },
+        {
+          "day": "Paris Street BCYF, 112 Paris St: Tuesday & Friday",
+          "time": "12pm-2pm"
+        },
+        {
+          "day": "Grace Federated Church, 760 Saratoga St: 1st & 2nd Saturday",
+          "time": "7am-9am"
+        }
+      ]
+    },
+    "patch": {
+      "services": [
+        "Get groceries",
+        "Get food help"
+      ],
+      "lastVerified": "2026-12",
+      "serviceChips": [
+        "Get groceries",
+        "Get food help"
+      ],
+      "highlights": "Get groceries, Get food help"
+    },
+    "sources": [
+      "https://ymcaboston.org/wp-content/uploads/2026/04/YMCA-of-Greater-Boston-Grocery-Bag-Distribution-Program.pdf"
+    ],
+    "note": "Official schedule confirms all four published pickup windows. Remove unsupported no-appointment service chip.",
+    "reviewedOn": "2026-12-05"
+  },
+  {
+    "id": "HgjucUkz7dxNFnAPqvKS",
+    "title": "La Colaborativa",
+    "before": {
+      "address": "318 Broadway, Chelsea, MA 02150",
+      "services": [
+        "Get immigration help",
+        "Get mental health support",
+        "Get work help"
+      ],
+      "summaryEs": "Reciba ayuda con inmigración, comida, vivienda y derechos de los trabajadores. También ofrecen consejería de salud mental para familias latinas.",
+      "hours": "",
+      "actionLinks": [
+        {
+          "labelEn": "Get stabilization services & intake",
+          "url": "https://la-colaborativa.org/what-we-do/stabilization-services/",
+          "labelEs": "Obtenga servicios de estabilización y admisión"
+        }
+      ],
+      "lastVerified": "2026-09",
+      "description": "Get help with immigration, food, housing, and workers' rights. They also offer mental health counseling for Latino families",
+      "isPublished": true,
+      "isActive": true,
+      "phone": "617-889-6080",
+      "url": "https://la-colaborativa.org/",
+      "highlights": "Get immigration help, Get mental health support, Get work help",
+      "serviceChips": [
+        "Get immigration help",
+        "Get mental health support",
+        "Get work help"
+      ],
+      "hoursEs": null,
+      "hoursRows": null
+    },
+    "patch": {
+      "description": "Get help with housing stability, basic needs, and mental health support. Services begin with an intake to connect you with the right program. See the stabilization services page for details.",
+      "summaryEs": "Reciba ayuda con estabilidad de vivienda, necesidades básicas y apoyo de salud mental. Los servicios comienzan con una evaluación para conectarle con el programa adecuado. Consulte la página de servicios de estabilización.",
+      "address": "",
+      "services": [
+        "Get housing help",
+        "Get mental health support",
+        "Get food help"
+      ],
+      "lastVerified": "2026-12",
+      "serviceChips": [
+        "Get housing help",
+        "Get mental health support",
+        "Get food help"
+      ],
+      "highlights": "Get housing help, Get mental health support, Get food help"
+    },
+    "sources": [
+      "https://la-colaborativa.org/what-we-do/stabilization-services/"
+    ],
+    "note": "Official page confirms intake, housing/basic-needs support and mental health referrals. Multiple program sites make the single youth-office address misleading; link directly to intake information.",
+    "reviewedOn": "2026-12-05"
+  },
+  {
+    "id": "HvQ6cF4OfobwTptodIcF",
+    "title": "Child Care Financial Assistance (EEC)",
+    "before": {
+      "address": "",
+      "services": [
+        "Get help paying for child care"
+      ],
+      "summaryEs": "Reciba ayuda del estado para pagar el cuidado infantil. Dependiendo de sus ingresos y su familia, puede pagar menos o no pagar nada. Puede haber una lista de espera.",
+      "hours": "",
+      "actionLinks": [],
+      "lastVerified": "2026-08",
+      "description": "Get help paying for child care through the state. Depending on your income and family, you may pay less or nothing at all. There may be a waitlist.",
+      "isPublished": true,
+      "isActive": true,
+      "phone": "",
+      "url": "https://childcare.mass.gov/families/frequently-asked-questions",
+      "hoursEs": null,
+      "hoursRows": null
+    },
+    "patch": {
+      "lastVerified": "2026-12"
+    },
+    "sources": [
+      "https://childcare.mass.gov/families/frequently-asked-questions"
+    ],
+    "note": "Official FAQ confirms income-based parent fees and waitlist.",
+    "reviewedOn": "2026-12-05"
+  },
+  {
+    "id": "JPm9kgAHjf1ltg4QyHKD",
+    "title": "Find Your Funds (Tax Help)",
+    "before": {
+      "address": "",
+      "services": [
+        "Get tax help",
+        "Get money back on taxes"
+      ],
+      "summaryEs": "Reciba ayuda gratis para declarar sus impuestos y recuperar dinero. Le muestran qué créditos de impuestos puede recibir. La ayuda es en inglés y español.",
+      "hours": "",
+      "actionLinks": [
+        {
+          "labelEn": "Start free tax filing now",
+          "url": "https://www.getyourrefund.org/fyf",
+          "labelEs": "Comience a declarar sus impuestos gratis"
+        }
+      ],
+      "lastVerified": "2026-08",
+      "description": "Get free help to file your taxes and get money back. They show you which tax credits you can get. Help is in English and Spanish.",
+      "isPublished": true,
+      "isActive": true,
+      "phone": "",
+      "url": "https://www.findyourfunds.org/",
+      "hoursEs": null,
+      "hoursRows": null
+    },
+    "patch": {
+      "actionLinks": [
+        {
+          "labelEn": "See free tax filing options",
+          "labelEs": "Vea opciones para declarar impuestos gratis",
+          "url": "https://www.findyourfunds.org/"
+        }
+      ],
+      "lastVerified": "2026-12"
+    },
+    "sources": [
+      "https://www.findyourfunds.org/"
+    ],
+    "note": "Official page confirms free filing options and tax-credit information. Replace start-now action with provider page so seasonal intake status is visible.",
+    "reviewedOn": "2026-12-05"
+  },
+  {
+    "id": "JnjjgXSrgyo7a1OmHOgl",
+    "title": "Consulate General of Guatemala — Providence, RI",
+    "before": {
+      "address": "555 Valley St, Building 61-321, Providence, RI 02908",
+      "services": [
+        "Get a Guatemalan passport",
+        "Get or renew my DPI",
+        "Get help with Guatemalan documents"
+      ],
+      "summaryEs": "Ayuda con documentos guatemaltecos como pasaportes, identificaciones (DPI) y otros trámites consulares. La oficina más cercana está en Providence, Rhode Island — no hay en Boston. Llame para hacer una cita.",
+      "hours": "Monday-Friday 8am-3pm; appointment required; serves Massachusetts, Rhode Island, New Hampshire, Vermont, and Maine",
+      "actionLinks": [],
+      "lastVerified": "2026-08",
+      "description": "Get help with Guatemalan documents like passports, national IDs (DPI), and other consular services. The closest office is in Providence, Rhode Island — there is none in Boston. Call to make an appointment.",
+      "isPublished": true,
+      "isActive": true,
+      "phone": "401-270-6345",
+      "url": "https://www.minex.gob.gt/detalle_sede/87",
+      "hoursEs": "Lunes-viernes 8am-3pm; se necesita cita; atiende a Massachusetts, Rhode Island, New Hampshire, Vermont y Maine",
+      "hoursRows": null
+    },
+    "patch": {
+      "description": "Get help with Guatemalan passports, national IDs (DPI), and consular documents at the Providence office. Check the official consular information for the service you need.",
+      "summaryEs": "Reciba ayuda con pasaportes guatemaltecos, documentos de identidad (DPI) y trámites consulares en Providence. Consulte la información consular oficial para el servicio que necesita.",
+      "hours": "Monday-Friday 8am-3pm",
+      "hoursEs": "Lunes-viernes 8am-3pm",
+      "lastVerified": "2026-12"
+    },
+    "sources": [
+      "https://www.renap.gob.gt/sites/default/files/actual_04052026_listado_misiones_diplomaticas.pdf",
+      "https://www.minex.gob.gt/detalle_sede/87"
+    ],
+    "note": "2026 RENAP directory confirms address, phone and weekday hours. MINEX browser presents bot challenge. Remove unconfirmed jurisdiction and universal appointment claims.",
+    "reviewedOn": "2026-12-05"
+  },
+  {
+    "id": "KmkFrkCTV8VMYF7pad28",
+    "title": "MA Attorney General's Fair Labor Hotline",
+    "before": {
+      "address": "",
+      "services": [
+        "Report unpaid wages",
+        "Report a problem at work"
+      ],
+      "summaryEs": "Reporte salarios no pagados u otros problemas en el trabajo. La Oficina de la Procuradora General ayuda a los trabajadores sin importar su estatus migratorio y no pregunta sobre su estatus. Su jefe no puede legalmente castigarlo ni reportarlo a inmigración por defender sus derechos en el trabajo.",
+      "hours": "Monday-Friday 10am-4pm",
+      "actionLinks": [],
+      "lastVerified": "2026-08",
+      "description": "Report unpaid wages or other problems at work. The Attorney General’s Office helps workers regardless of immigration status and does not ask about your status. Your boss cannot legally punish you or report you to immigration for speaking up about your workplace rights.",
+      "isPublished": true,
+      "isActive": true,
+      "phone": "617-727-3465",
+      "url": "https://www.mass.gov/how-to/file-a-workplace-complaint",
+      "hoursEs": null,
+      "hoursRows": null
+    },
+    "patch": {
+      "lastVerified": "2026-12"
+    },
+    "sources": [
+      "https://www.mass.gov/guides/massachusetts-blue-laws-and-working-on-sundays-and-holidays",
+      "https://www.mass.gov/info-details/resources-for-immigrants-in-massachusetts"
+    ],
+    "note": "Official state sources confirm hotline, hours and protection regardless of immigration status.",
+    "reviewedOn": "2026-12-05"
+  },
+  {
+    "id": "Mg9zk1Ay5BJGbV2zEe2J",
+    "title": "Consulate General of Mexico — Boston",
+    "before": {
+      "address": "55 Franklin St, Boston, MA 02110",
+      "services": [
+        "Get a Mexican passport",
+        "Get my matrícula consular",
+        "Get help with Mexican documents"
+      ],
+      "summaryEs": "Ayuda con documentos mexicanos como pasaportes, la matrícula consular y otros trámites consulares. Haga una cita por MEXITEL antes de ir.",
+      "hours": "Monday-Friday 9am-2pm; appointment required through MEXITEL",
+      "actionLinks": [
+        {
+          "labelEn": "Make a MEXITEL appointment",
+          "labelEs": "Haga una cita en MEXITEL",
+          "url": "https://citas.sre.gob.mx/",
+          "pdfUrl": ""
+        }
+      ],
+      "lastVerified": "2026-08",
+      "description": "Get help with Mexican documents like passports, the matrícula consular, and other consular services. Make an appointment through MEXITEL before you go.",
+      "isPublished": true,
+      "isActive": true,
+      "phone": "617-426-4181",
+      "url": "https://consulmex.sre.gob.mx/boston/",
+      "hoursEs": "Lunes-viernes 9am-2pm; se necesita cita por MEXITEL",
+      "hoursRows": null
+    },
+    "patch": {
+      "description": "Get help with Mexican passports, the matrícula consular, and other consular services. Use the official MiConsulado appointment portal before visiting.",
+      "summaryEs": "Reciba ayuda con pasaportes mexicanos, la matrícula consular y otros trámites. Use el portal oficial de citas MiConsulado antes de ir.",
+      "hours": "Public service: Monday-Friday 9am-2pm; appointment required",
+      "hoursEs": "Atención al público: lunes-viernes 9am-2pm; se necesita cita",
+      "actionLinks": [
+        {
+          "labelEn": "Book a MiConsulado appointment",
+          "labelEs": "Haga una cita en MiConsulado",
+          "url": "https://citas.sre.gob.mx/"
+        }
+      ],
+      "lastVerified": "2026-12"
+    },
+    "sources": [
+      "https://portales.sre.gob.mx/directorio/consulados-de-mexico-en-el-exterior/boston",
+      "https://citas.sre.gob.mx/"
+    ],
+    "note": "Official SRE directory confirms address, phone and public hours. Modernize booking terminology.",
+    "reviewedOn": "2026-12-05"
+  },
+  {
+    "id": "PuDxmKs3fAaeIKCXKLUK",
+    "title": "Matahari Women Workers' Center",
+    "before": {
+      "eventLink": "http://www.matahariboston.org/mission",
+      "address": "50 Milk St 16th Floor 16th Floor, Boston, MA 02109",
+      "services": [
+        "Learn your rights as a domestic worker",
+        "Get help with a work problem",
+        "Join a workshop"
+      ],
+      "summaryEs": "Conozca sus derechos como niñera, trabajadora de limpieza o cuidadora en el hogar. Reciba ayuda con problemas en el trabajo y aprenda cómo la ley de Massachusetts protege a las trabajadoras del hogar.",
+      "hours": "Tues-Thur 10am-6pm; Fri  10am-5pm",
+      "actionLinks": [],
+      "lastVerified": "2026-08",
+      "description": "Learn about your rights as a nanny, house cleaner, or home caregiver. Get help with problems at work and learn how Massachusetts law protects domestic workers.",
+      "isPublished": true,
+      "isActive": true,
+      "phone": "(617) 795-4866",
+      "url": "http://www.matahariboston.org/mission",
+      "hoursEs": null,
+      "hoursRows": null
+    },
+    "patch": {
+      "url": "https://www.matahariboston.org/mission",
+      "hours": "",
+      "address": "",
+      "lastVerified": "2026-12",
+      "eventLink": "https://www.matahariboston.org/mission"
+    },
+    "sources": [
+      "https://www.matahariboston.org/mission",
+      "https://www.matahariboston.org/",
+      "https://resist.networkforgood.com/projects/148870-fiscal-sponsor-matahari"
+    ],
+    "note": "Official mission and membership information corroborate worker organizing; fiscal sponsor confirms phone. Remove unsupported office address/hours rather than require a call.",
+    "reviewedOn": "2026-12-05"
+  },
+  {
+    "id": "RoebAitHXGz2tvLx4OKw",
+    "title": "Consulate General of Brazil — Boston",
+    "before": {
+      "address": "175 Purchase St, Boston, MA 02110",
+      "services": [
+        "Get a Brazilian passport",
+        "Get my CPF or Brazilian ID",
+        "Get help with Brazilian documents"
+      ],
+      "summaryEs": "Ayuda con documentos brasileños como pasaportes, CPF y otros trámites consulares. Todo trámite presencial empieza en línea en e-Consular, y contestan preguntas por correo, no por teléfono.",
+      "hours": "Monday-Friday 8:30am-12:30pm; every in-person service starts online in e-Consular",
+      "actionLinks": [
+        {
+          "labelEn": "Start an appointment in e-Consular",
+          "labelEs": "Empiece una cita en e-Consular",
+          "url": "https://ec-boston.itamaraty.gov.br/",
+          "pdfUrl": ""
+        }
+      ],
+      "lastVerified": "2026-08",
+      "description": "Get help with Brazilian documents like passports, CPF, and other consular services. Every in-person visit starts online in e-Consular, and questions are answered by email, not phone.",
+      "isPublished": true,
+      "isActive": true,
+      "phone": "617-542-4000",
+      "url": "https://www.gov.br/mre/pt-br/consulado-boston/informacoes-gerais",
+      "hoursEs": "Lunes-viernes 8:30am-12:30pm; todo trámite presencial empieza en línea en e-Consular",
+      "hoursRows": null
+    },
+    "patch": {
+      "phone": "",
+      "lastVerified": "2026-12"
+    },
+    "sources": [
+      "https://www.gov.br/mre/pt-br/consulado-boston/informacoes-gerais"
+    ],
+    "note": "Browser confirms address, hours and appointment requirement on page updated December 4. Remove general phone because official page explicitly says no telephone service.",
+    "reviewedOn": "2026-12-05"
+  },
+  {
+    "id": "Va0zydBZQqmH290pjccG",
+    "title": "International Institute of New England (IINE)",
+    "before": {
+      "address": "",
+      "services": [
+        "Take English classes",
+        "Get help finding a job",
+        "Get immigration help"
+      ],
+      "summaryEs": "Tome clases de inglés gratis o de bajo costo para adultos, desde nivel principiante hasta avanzado. IINE también ayuda a inmigrantes y refugiados con empleo, ciudadanía y otros servicios.",
+      "hours": "",
+      "actionLinks": [],
+      "lastVerified": "2026-08",
+      "description": "Take free or low-cost English classes for adults, from beginner to advanced levels. IINE also helps immigrants and refugees with jobs, citizenship, and other services.",
+      "isPublished": true,
+      "isActive": true,
+      "phone": "",
+      "url": "https://iine.org/what-we-do/education/english-for-speakers-of-other-languages-esol/",
+      "hoursEs": null,
+      "hoursRows": null
+    },
+    "patch": {
+      "description": "Take free English classes for adults at several levels, in person, online, or hybrid. Classes usually have a waitlist. Use the program information form on the website to get started. IINE also offers employment and immigration services.",
+      "summaryEs": "Tome clases gratuitas de inglés para adultos de varios niveles, presenciales, en línea o híbridas. Generalmente hay lista de espera. Use el formulario del programa en el sitio para comenzar. IINE también ofrece servicios de empleo e inmigración.",
+      "lastVerified": "2026-12"
+    },
+    "sources": [
+      "https://iine.org/what-we-do/education/english-for-speakers-of-other-languages-esol/"
+    ],
+    "note": "Official page confirms free classes, multiple levels and typical waitlist; replace low-cost ambiguity.",
+    "reviewedOn": "2026-12-05"
+  },
+  {
+    "id": "e7aGhmTIECOBwS3KlAjp",
+    "title": "La Comunidad",
+    "before": {
+      "address": "471 Broadway, Everett, MA 02149",
+      "services": [
+        "Get immigration help",
+        "Get tax help",
+        "Translate documents"
+      ],
+      "summaryEs": "Reciba ayuda con solicitudes de inmigración, impuestos y traducción de documentos. La Comunidad también ofrece clases de inglés, ciudadanía y alfabetización de adultos. Llame para consultar precios, citas y horarios actuales.",
+      "hours": "",
+      "actionLinks": [
+        {
+          "labelEn": "See immigration services",
+          "url": "https://lacomunidadinc.org/services-servicios",
+          "labelEs": "Vea los servicios de inmigración"
+        }
+      ],
+      "lastVerified": "2026-08",
+      "description": "Get help with immigration applications, taxes, and document translation. La Comunidad also offers English, citizenship, and adult literacy classes. Call to ask about fees, appointments, and current class schedules.",
+      "isPublished": true,
+      "isActive": true,
+      "phone": "617-387-9996",
+      "url": "https://lacomunidadinc.org/",
+      "hoursEs": null,
+      "hoursRows": null
+    },
+    "patch": {
+      "lastVerified": "2026-12"
+    },
+    "sources": [
+      "https://lacomunidadinc.org/services-servicios",
+      "https://lacomunidadinc.org/contact-us%2Fcontactanos"
+    ],
+    "note": "Current services/address/phone corroborated; no unsupported price claim remains.",
+    "reviewedOn": "2026-12-05"
+  },
+  {
+    "id": "e8ZdCGj1ws7PIWJQpfLJ",
+    "title": "Neighborhood of Affordable Housing (NOAH)",
+    "before": {
+      "address": "143 Border Street, East Boston, MA 02128",
+      "services": [
+        "Find affordable housing",
+        "Get help buying a home",
+        "Take English classes"
+      ],
+      "summaryEs": "Reciba ayuda para encontrar vivienda asequible y comprar una casa. NOAH también ofrece programas para jóvenes y clases de inglés. El sitio indica $20 por ciclo de inglés; consulte horarios e inscripción actuales.",
+      "hours": "Monday-Friday 9am-5pm",
+      "actionLinks": [
+        {
+          "labelEn": "See affordable & rental housing",
+          "url": "https://noahcdc.org/real-estate-development--housing",
+          "labelEs": "Vea vivienda asequible y de alquiler"
+        }
+      ],
+      "lastVerified": "2026-08",
+      "description": "Get help finding affordable housing and buying a home. NOAH also offers youth programs and English classes. The website lists English classes at $20 per cycle; ask about current schedules and registration.",
+      "isPublished": true,
+      "isActive": true,
+      "phone": "617-567-5882",
+      "url": "https://noahcdc.org/",
+      "hoursEs": null,
+      "hoursRows": null
+    },
+    "patch": {
+      "description": "Find affordable housing resources, homebuyer education, English classes, and youth programs. Visit the program pages for current enrollment information.",
+      "summaryEs": "Encuentre recursos de vivienda asequible, educación para comprar vivienda, clases de inglés y programas para jóvenes. Consulte las páginas de los programas para información de inscripción.",
+      "hours": "",
+      "lastVerified": "2026-12"
+    },
+    "sources": [
+      "https://noahcdc.org/contact",
+      "https://noahcdc.org/"
+    ],
+    "note": "Housing, homebuyer, English and youth programs are published. Remove unconfirmed office hours and precise course fee.",
+    "reviewedOn": "2026-12-05"
+  },
+  {
+    "id": "eF3AltMNHrhx31qyI2gS",
+    "title": "Consulate General of Cape Verde — Quincy",
+    "before": {
+      "eventLink": "",
+      "address": "300 Congress St, Suite 204, Quincy, MA 02169",
+      "services": [
+        "Get a Cape Verdean passport",
+        "Get my Cape Verdean ID",
+        "Get help with Cape Verdean documents"
+      ],
+      "summaryEs": "Ayuda con documentos caboverdianos como pasaportes, identificaciones nacionales y otros trámites consulares. Esta oficina está en Quincy, no en Boston. Llame antes de ir para preguntar qué papeles llevar.",
+      "hours": "Monday-Friday 9am-1pm",
+      "actionLinks": [],
+      "lastVerified": "2026-08",
+      "description": "Get help with Cape Verdean documents like passports, national IDs, and other consular services. This office is in Quincy, not Boston. Call before you go to ask which papers to bring.",
+      "isPublished": true,
+      "isActive": true,
+      "phone": "617-353-0014",
+      "url": "",
+      "hoursEs": "Lunes-viernes 9am-1pm",
+      "hoursRows": null
+    },
+    "patch": {
+      "url": "https://portalconsular.mnec.gov.cv/rede-consular",
+      "hours": "",
+      "hoursEs": "",
+      "lastVerified": "2026-12",
+      "eventLink": "https://portalconsular.mnec.gov.cv/rede-consular"
+    },
+    "sources": [
+      "https://portalconsular.mnec.gov.cv/rede-consular",
+      "https://www.cvassociation.org/consular-assistance"
+    ],
+    "note": "Official directory confirms Quincy address; community partner confirms phone and passport/document services. Do not substitute partner-service hours for consulate hours; remove unsupported hours and add official directory.",
+    "reviewedOn": "2026-12-05"
+  },
+  {
+    "id": "eFM0C58XW3ggLkz3wtXM",
+    "title": "The Home for Little Wanderers – Family Resource Centers",
+    "before": {
+      "eventLink": "https://www.thehome.org/",
+      "address": "90 Everett Ave, 4th Floor, Chelsea, MA 02150",
+      "services": [
+        "Take parenting classes",
+        "Take English classes",
+        "Get diapers"
+      ],
+      "summaryEs": "Reciba clases de crianza, clases de inglés y programas para niños, todo gratis. También puede recibir pañales, leche de fórmula y jabón gratis una vez al mes.",
+      "hours": "Monday 9am-3pm; Tuesday-Thursday 10am-7pm; Friday 9am-1pm; Saturday 10am-2pm",
+      "actionLinks": [
+        {
+          "labelEn": "Request help from The Home",
+          "url": "https://www.thehome.org/get-help/",
+          "labelEs": "Solicite ayuda de The Home"
+        }
+      ],
+      "lastVerified": "2026-08",
+      "description": "Get free parenting classes, English classes, and programs for children. You can also get free diapers, baby formula, and soap once a month.",
+      "isPublished": true,
+      "isActive": true,
+      "phone": "617-437-8550",
+      "url": "https://www.thehome.org/",
+      "hoursEs": null,
+      "hoursRows": null
+    },
+    "patch": {
+      "description": "Get free parenting support, English classes, and programs for children. After completing an intake, households can receive diapers, formula, and hygiene supplies once a month.",
+      "summaryEs": "Reciba apoyo gratuito para padres, clases de inglés y programas para niños. Después de completar una evaluación de ingreso, las familias pueden recibir pañales, fórmula y productos de higiene una vez al mes.",
+      "url": "https://www.thehome.org/programs/family-resource-centers/",
+      "hours": "Monday 9am-3pm; Tuesday-Thursday 10am-7pm; Friday 9am-1pm; 1st and 3rd Saturday 10am-2pm",
+      "hoursEs": "Lunes 9am-3pm; martes-jueves 10am-7pm; viernes 9am-1pm; primer y tercer sábado 10am-2pm",
+      "lastVerified": "2026-12",
+      "eventLink": "https://www.thehome.org/programs/family-resource-centers/"
+    },
+    "sources": [
+      "https://www.thehome.org/programs/family-resource-centers/",
+      "https://www.frcma.org/intranet/location/harbor-area-family-resource-center/"
+    ],
+    "note": "Official provider confirms monthly essentials after intake; Saturday in-person service is first and third only.",
+    "reviewedOn": "2026-12-05"
+  },
+  {
+    "id": "eQwUy0g8u4c36n5PicxY",
+    "title": "MA Department of Transitional Assistance (DTA)",
+    "before": {
+      "address": "80 Everett Avenue, Chelsea, MA 02150",
+      "services": [
+        "Get cash help",
+        "Apply for SNAP"
+      ],
+      "summaryEs": "Esta oficina del estado le ayuda a solicitar beneficios de comida (SNAP), ayuda en efectivo y capacitación laboral. Llame o solicite en línea en DTAConnect.com.",
+      "hours": "Monday-Friday 8am-5pm",
+      "actionLinks": [
+        {
+          "labelEn": "Apply for SNAP / cash benefits online",
+          "url": "https://dtaconnect.eohhs.mass.gov/apply",
+          "labelEs": "Solicite SNAP o beneficios en efectivo en línea"
+        }
+      ],
+      "lastVerified": "2026-08",
+      "description": "This state office helps you apply for SNAP food benefits, cash help, and job training. Call or apply online at DTAConnect.com.",
+      "isPublished": true,
+      "isActive": true,
+      "phone": "877-382-2363",
+      "url": "https://www.mass.gov/orgs/department-of-transitional-assistance",
+      "hoursEs": null,
+      "hoursRows": null
+    },
+    "patch": {
+      "hours": "Office: Monday-Friday 8am-5pm; assistance line case managers: Monday-Friday 8:15am-4:45pm",
+      "hoursEs": "Oficina: lunes-viernes 8am-5pm; gestores por teléfono: lunes-viernes 8:15am-4:45pm",
+      "lastVerified": "2026-12"
+    },
+    "sources": [
+      "https://www.mass.gov/locations/dta-chelsea-center-transitional-assistance-office",
+      "https://www.mass.gov/info-details/home-energy-assistance"
+    ],
+    "note": "Separate office lobby hours from case-manager telephone hours.",
+    "reviewedOn": "2026-12-05"
+  },
+  {
+    "id": "ftfx4zJIL11IfQjhSKIo",
+    "title": "East Boston Community Council",
+    "before": {
+      "address": "282 Meridian Street, 2nd Floor, East Boston, MA 02128",
+      "services": [
+        "Get immigration help",
+        "Take English classes",
+        "Take GED classes in Spanish"
+      ],
+      "summaryEs": "Reciba ayuda local con su green card, la ciudadanía y papeles de inmigración. También tienen clases de inglés y clases de GED en español.",
+      "hours": "",
+      "actionLinks": [
+        {
+          "labelEn": "View state directory listing",
+          "labelEs": "Vea el directorio estatal",
+          "url": "https://www.mass.gov/info-details/ori-community-partners-directory"
+        }
+      ],
+      "lastVerified": "2026-08",
+      "description": "Get local help with your green card, citizenship, and immigration papers. They also have English classes and GED classes in Spanish.",
+      "isPublished": true,
+      "isActive": true,
+      "phone": "617-567-2750",
+      "url": "https://www.mass.gov/info-details/ori-community-partners-directory",
+      "highlights": "Get immigration help, Take English classes, Take GED classes in Spanish",
+      "serviceChips": [
+        "Get immigration help",
+        "Take English classes",
+        "Take GED classes in Spanish"
+      ],
+      "hoursEs": null,
+      "hoursRows": null
+    },
+    "patch": {
+      "description": "Get local help with citizenship and immigration applications. The organization also offers English classes and community education.",
+      "summaryEs": "Reciba ayuda local con ciudadanía y solicitudes de inmigración. La organización también ofrece clases de inglés y educación comunitaria.",
+      "services": [
+        "Get immigration help",
+        "Take English classes"
+      ],
+      "lastVerified": "2026-12",
+      "serviceChips": [
+        "Get immigration help",
+        "Take English classes"
+      ],
+      "highlights": "Get immigration help, Take English classes"
+    },
+    "sources": [
+      "https://www.mass.gov/info-details/ori-community-partners-directory",
+      "https://www.justice.gov/eoir/media/1398081/dl?inline=",
+      "https://englishfornewbostonians.org/our-work/programs/"
+    ],
+    "note": "State and federal directories corroborate organization/contact and immigration services; funder corroborates English classes. Remove unsubstantiated Spanish GED claim.",
+    "reviewedOn": "2026-12-05"
+  },
+  {
+    "id": "ipBCBYM0hh7s6ZW66wOf",
+    "title": "BEST Hospitality Training",
+    "before": {
+      "address": "101 Station Landing, Fourth Floor, Medford, MA 02155",
+      "services": [
+        "Train for hotel & restaurant jobs",
+        "Practice job skills"
+      ],
+      "summaryEs": "Tome capacitación gratuita para trabajos en hoteles y restaurantes. También tienen clases gratis de inglés, HSE, ciudadanía y computación.",
+      "hours": "",
+      "actionLinks": [
+        {
+          "labelEn": "See job seeker training programs",
+          "url": "https://besthtc.org/job-seekers#classes",
+          "labelEs": "Vea programas de capacitación para buscar empleo"
+        }
+      ],
+      "lastVerified": "2026-08",
+      "description": "Take free training for hotel and restaurant jobs. They also have free English, HSE, citizenship, and computer classes.",
+      "isPublished": true,
+      "isActive": true,
+      "phone": "617-542-1177",
+      "url": "https://besthtc.org/",
+      "hoursEs": null,
+      "hoursRows": null
+    },
+    "patch": {
+      "description": "Explore hotel job training and career coaching. Job seeker programs require U.S. work authorization and English communication skills; other requirements vary by program. Attend an information session or use the program interest form to apply.",
+      "summaryEs": "Explore capacitación para empleos de hotel y asesoramiento profesional. Los programas para solicitantes requieren autorización para trabajar en EE.UU. y comunicarse en inglés; otros requisitos varían según el programa. Asista a una sesión informativa o use el formulario de interés.",
+      "address": "450 Summer Street, Boston, MA 02210 (Seaport Training Center)",
+      "hours": "Job seeker information sessions: Tuesday 11am",
+      "hoursEs": "Sesiones informativas para solicitantes: martes 11am",
+      "lastVerified": "2026-12"
+    },
+    "sources": [
+      "https://besthtc.org/job-seekers",
+      "https://besthtc.org/"
+    ],
+    "note": "Provider lists Seaport information sessions and job seeker requirements; old Medford address and unrestricted free ancillary-class claim removed.",
+    "reviewedOn": "2026-12-05"
+  },
+  {
+    "id": "kY1Qv7hP5P3FLP2U09hW",
+    "title": "Asian American Civic Association (AACA)",
+    "before": {
+      "address": "87 Tyler Street, Boston, MA 02111",
+      "services": [
+        "Get job training",
+        "Take English classes",
+        "Get community help"
+      ],
+      "summaryEs": "Tome cursos de capacitación laboral y clases de inglés. También le ofrecen asesoramiento de carrera y ayuda para buscar trabajo.",
+      "hours": "",
+      "actionLinks": [
+        {
+          "labelEn": "See job training programs",
+          "url": "https://www.aaca-boston.org/training-program",
+          "labelEs": "Vea programas de capacitación laboral"
+        }
+      ],
+      "lastVerified": "2026-08",
+      "description": "Take job training courses and English classes. They also help you with career coaching and finding a job.",
+      "isPublished": true,
+      "isActive": true,
+      "phone": "617-426-9492",
+      "url": "https://www.aaca-boston.org/",
+      "hoursEs": null,
+      "hoursRows": null
+    },
+    "patch": {
+      "lastVerified": "2026-12"
+    },
+    "sources": [
+      "https://www.aaca-boston.org/"
+    ],
+    "note": "Official site confirms programs, address and phone.",
+    "reviewedOn": "2026-12-05"
+  },
+  {
+    "id": "m5is5IAec1EYNmsJ4O0X",
+    "title": "Family Nurturing Center",
+    "before": {
+      "address": "200 Bowdoin Street, Dorchester, MA 02122",
+      "services": [
+        "Take parenting classes",
+        "Home visits available"
+      ],
+      "summaryEs": "Reciba programas y apoyo gratis para padres que crían niños pequeños. Ofrecen grupos de juego, visitas a casa y clases para ayudar a su familia.",
+      "hours": "",
+      "actionLinks": [],
+      "lastVerified": "2026-08",
+      "description": "Get free programs and support for parents raising young children. They offer playgroups, home visits, and classes to help your family.",
+      "isPublished": true,
+      "isActive": true,
+      "phone": "617-474-1143",
+      "url": "https://familynurturing.org/",
+      "highlights": "Take parenting classes, Home visits available",
+      "serviceChips": [
+        "Take parenting classes",
+        "Home visits available"
+      ],
+      "hoursEs": null,
+      "hoursRows": null
+    },
+    "patch": {
+      "description": "Find parenting education, playgroups, and early childhood family support. Visit the website to see programs and registration information for your neighborhood.",
+      "summaryEs": "Encuentre educación para padres, grupos de juego y apoyo familiar para la primera infancia. Consulte los programas e información de inscripción para su vecindario en el sitio web.",
+      "services": [
+        "Take parenting classes"
+      ],
+      "lastVerified": "2026-12",
+      "serviceChips": [
+        "Take parenting classes"
+      ],
+      "highlights": "Take parenting classes"
+    },
+    "sources": [
+      "https://familynurturing.org/",
+      "https://familynurturing.org/family-engagement/"
+    ],
+    "note": "Official pages confirm parenting education and early childhood engagement. Remove unconfirmed free/home-visit promises.",
+    "reviewedOn": "2026-12-05"
+  },
+  {
+    "id": "mHFOMRnEplWcwOCalTKf",
+    "title": "East Boston ABCD Clothing & Essentials",
+    "before": {
+      "address": "21 Meridian Street, East Boston, MA 02128",
+      "services": [
+        "Get clothes",
+        "Get basic needs"
+      ],
+      "summaryEs": "Consiga ropa y artículos básicos gratis como jabón y zapatos. Cualquiera puede ir y no se requiere prueba de ingresos.",
+      "hours": "Monday 11am-5pm; Tuesday-Friday 9am-5pm",
+      "actionLinks": [
+        {
+          "labelEn": "East Boston office hours & contact",
+          "url": "https://bostonabcd.org/location/east-boston/",
+          "labelEs": "Horario y contacto de la oficina de East Boston"
+        }
+      ],
+      "lastVerified": "2026-08",
+      "description": "Get free clothes and household basics like soap and shoes. Anyone can visit, and no proof of income is needed.",
+      "isPublished": true,
+      "isActive": true,
+      "phone": "617-567-8857",
+      "url": "https://bostonabcd.org/service/clothing-and-essentials/",
+      "hoursEs": null,
+      "hoursRows": null
+    },
+    "patch": {
+      "description": "Get help finding clothing and essential household items through East Boston APAC. ABCD serves income-eligible residents; availability and program requirements vary.",
+      "summaryEs": "Reciba ayuda para conseguir ropa y artículos esenciales del hogar mediante East Boston APAC. ABCD atiende a residentes que cumplen los requisitos de ingresos; la disponibilidad y los requisitos varían.",
+      "actionLinks": [
+        {
+          "labelEn": "East Boston office hours & contact",
+          "labelEs": "Horario y contacto de la oficina de East Boston",
+          "url": "https://bostonabcd.org/location/east-boston-apac/"
+        }
+      ],
+      "lastVerified": "2026-12"
+    },
+    "sources": [
+      "https://bostonabcd.org/service/clothing-and-essentials/",
+      "https://bostonabcd.org/location/east-boston-apac/"
+    ],
+    "note": "Provider describes help for income-eligible residents; no proof-of-income/no-eligibility guarantee is published.",
+    "reviewedOn": "2026-12-05"
+  },
+  {
+    "id": "n0gKQbe1gvueQfkDaWdU",
+    "title": "Central Community Church (Clothing)",
+    "before": {
+      "address": "50 Bennington St, Boston, MA 02128",
+      "services": [
+        "Get clothes"
+      ],
+      "summaryEs": "Consiga ropa gratis aquí todos los viernes de 11am a 2pm. No necesita cita ni prueba de ingresos.",
+      "hours": "Friday 11am-2pm",
+      "actionLinks": [
+        {
+          "labelEn": "See clothing pantry hours",
+          "url": "https://www.bostonccc.org/ministries.html",
+          "labelEs": "Vea el horario de la despensa de ropa"
+        }
+      ],
+      "lastVerified": "2026-08",
+      "description": "Get free clothes here every Friday from 11am to 2pm. You do not need an appointment or proof of income.",
+      "isPublished": true,
+      "isActive": true,
+      "phone": "617-569-7339",
+      "url": "https://www.bostonccc.org/",
+      "hoursEs": null,
+      "hoursRows": null
+    },
+    "patch": {
+      "description": "Visit the clothing pantry on Fridays, 11am-2pm. The church also lists a phone number to arrange an appointment if needed.",
+      "summaryEs": "Visite la despensa de ropa los viernes, de 11am a 2pm. La iglesia también ofrece un teléfono para concertar una cita si la necesita.",
+      "lastVerified": "2026-12"
+    },
+    "sources": [
+      "https://www.bostonccc.org/ministries.html"
+    ],
+    "note": "Provider confirms Friday clothing pantry and phone; remove unsupported no-appointment/no-income-document claims.",
+    "reviewedOn": "2026-12-05"
+  },
+  {
+    "id": "pkizk5s5rUJ4ZVAah624",
+    "title": "JVS Boston",
+    "before": {
+      "address": "75 Federal Street, 3rd Floor, Boston, MA 02110",
+      "services": [
+        "Get job training",
+        "Find a job program",
+        "Practice job skills"
+      ],
+      "summaryEs": "Reciba capacitación laboral, asesoramiento de carrera y clases de inglés. Su programa de inglés es 4 mañanas por semana, a menos que ya trabaje 20 horas o más.",
+      "hours": "Monday-Friday 9am-5pm",
+      "actionLinks": [
+        {
+          "labelEn": "Apply for job training & career help",
+          "url": "https://www.jvs-boston.org/uif-program-applications/?tfa_524=front-page-application",
+          "labelEs": "Solicite capacitación laboral y ayuda profesional"
+        }
+      ],
+      "lastVerified": "2026-08",
+      "description": "Get job training, career coaching, and English classes. Their English program meets 4 mornings a week, unless you already work 20 hours or more.",
+      "isPublished": true,
+      "isActive": true,
+      "phone": "617-399-3131",
+      "url": "https://www.jvs-boston.org/",
+      "hoursEs": null,
+      "hoursRows": null
+    },
+    "patch": {
+      "description": "Get job training, career coaching, and English classes. Use the program inquiry form to learn about eligibility, schedules, and enrollment.",
+      "summaryEs": "Reciba capacitación laboral, asesoramiento profesional y clases de inglés. Use el formulario de consulta para conocer requisitos, horarios e inscripción.",
+      "lastVerified": "2026-12"
+    },
+    "sources": [
+      "https://www.jvs-boston.org/",
+      "https://www.jvs-boston.org/contact/"
+    ],
+    "note": "Services, contact and office hours confirmed. Remove unsupported universal English attendance/work-hour rule.",
+    "reviewedOn": "2026-12-05"
+  },
+  {
+    "id": "pvlMYEM1KKdB4rmS1j0J",
+    "title": "East Boston Soup Kitchen",
+    "before": {
+      "address": "28 Paris Street, East Boston, MA 02128",
+      "services": [
+        "Get a hot meal",
+        "No appointment needed",
+        "Get food help"
+      ],
+      "summaryEs": "Reciba una comida caliente gratis y bolsas de comida todos los martes. No necesita cita ni prueba de ingresos.",
+      "hours": "Tuesday 9am-11am; Tuesday 12pm-2pm; Tuesday 5pm-7pm",
+      "actionLinks": null,
+      "lastVerified": "2026-08",
+      "description": "Get a free hot meal and bags of food every Tuesday. You do not need an appointment or proof of income.",
+      "isPublished": true,
+      "isActive": true,
+      "phone": "617-418-7399",
+      "url": "https://www.ebcsk.org/",
+      "highlights": "Get a hot meal, No appointment needed, Get food help",
+      "serviceChips": [
+        "Get a hot meal",
+        "No appointment needed",
+        "Get food help"
+      ],
+      "hoursEs": null,
+      "hoursRows": null
+    },
+    "patch": {
+      "description": "Get food and basic-needs support from East Boston Community Soup Kitchen. The organization lists Tuesday serving days; see its website for current program information.",
+      "summaryEs": "Reciba alimentos y apoyo para necesidades básicas de East Boston Community Soup Kitchen. La organización indica servicio los martes; consulte su sitio para información actual.",
+      "hours": "Tuesday serving days",
+      "hoursEs": "Servicio los martes",
+      "phone": "",
+      "services": [
+        "Get a hot meal",
+        "Get food help"
+      ],
+      "lastVerified": "2026-12",
+      "serviceChips": [
+        "Get a hot meal",
+        "Get food help"
+      ],
+      "highlights": "Get a hot meal, Get food help"
+    },
+    "sources": [
+      "https://www.ebcsk.org/",
+      "https://www.ebcsk.org/contact"
+    ],
+    "note": "Provider confirms Tuesday service and food/basic-needs support. Exact three daily windows, phone and no-document/no-appointment claims not substantiated; remove them.",
+    "reviewedOn": "2026-12-05"
+  },
+  {
+    "id": "qQZfIJdgAHf4NqeVdrxX",
+    "title": "Consulate General of Haiti — Boston",
+    "before": {
+      "address": "333 Washington St, Suite 851, Boston, MA 02108",
+      "services": [
+        "Get a Haitian passport",
+        "Get my Haitian ID",
+        "Get help with Haitian documents"
+      ],
+      "summaryEs": "Ayuda con documentos haitianos como pasaportes, identificaciones nacionales y otros trámites consulares. El personal habla creole haitiano y francés. Llame antes de ir para preguntar qué papeles llevar.",
+      "hours": "Monday-Friday 9am-4pm",
+      "actionLinks": [],
+      "lastVerified": "2026-08",
+      "description": "Get help with Haitian documents like passports, national IDs, and other consular services. Staff speak Haitian Creole and French. Call before you go to ask which papers to bring.",
+      "isPublished": true,
+      "isActive": true,
+      "phone": "617-266-3660",
+      "url": "https://www.cghaitiboston.org/",
+      "hoursEs": "Lunes-viernes 9am-4pm",
+      "hoursRows": null
+    },
+    "patch": {
+      "hours": "Monday-Friday 9am-3pm",
+      "hoursEs": "Lunes-viernes 9am-3pm",
+      "lastVerified": "2026-12"
+    },
+    "sources": [
+      "https://www.cghaitiboston.org/"
+    ],
+    "note": "Browser confirms address and phone; published weekday closing time is 3pm, not 4pm.",
+    "reviewedOn": "2026-12-05"
+  },
+  {
+    "id": "qr6RShk8gAyzxpTwM77p",
+    "title": "Consulate of Honduras — Chelsea",
+    "before": {
+      "eventLink": "",
+      "address": "90 Everett Ave, 3rd Floor, Chelsea, MA 02150",
+      "services": [
+        "Get a Honduran passport",
+        "Get or renew my Honduran DNI",
+        "Get help with Honduran documents"
+      ],
+      "summaryEs": "Ayuda con documentos hondureños como pasaportes, identificaciones (DNI) y otros trámites consulares. Esta oficina está en Chelsea, cerca de East Boston. Debe hacer una cita antes de ir.",
+      "hours": "Monday-Friday 9am-3pm; appointment required",
+      "actionLinks": [],
+      "lastVerified": "2026-08",
+      "description": "Get help with Honduran documents like passports, national IDs (DNI), and other consular services. This office is in Chelsea, close to East Boston. You must make an appointment before you go.",
+      "isPublished": true,
+      "isActive": true,
+      "phone": "617-819-4885",
+      "url": "",
+      "hoursEs": "Lunes-viernes 9am-3pm; se necesita cita",
+      "hoursRows": null
+    },
+    "patch": {
+      "url": "https://sreci.gob.hn/servicios/citas-consulares/",
+      "phone": "",
+      "hours": "",
+      "hoursEs": "",
+      "lastVerified": "2026-12",
+      "eventLink": "https://sreci.gob.hn/servicios/citas-consulares/"
+    },
+    "sources": [
+      "https://sreci.gob.hn/servicios/citas-consulares/",
+      "https://redhonduras.hn/en/directory/consulate-honduras-boston-ma/"
+    ],
+    "note": "Official ministry has public booking route; recently updated directory corroborates Chelsea location. Conflicting phone/hours are removed instead of guessed.",
+    "reviewedOn": "2026-12-05"
+  },
+  {
+    "id": "rVB5pS7wdbfg2YFq5xnN",
+    "title": "East Boston Adult Family Shelter - Our Daily Bread Pantry",
+    "before": {
+      "address": "56 Havre St, East Boston, MA 02128",
+      "services": [
+        "Get emergency food",
+        "ID not required",
+        "Get food help"
+      ],
+      "summaryEs": "Consiga comida de emergencia gratis los domingos y miércoles, de 3pm a 4pm, en la puerta blanca al lado del edificio. La primera vez, traiga identificación y prueba de dirección de su casa (una foto en su teléfono está bien), pero igual le darán comida aunque no las tenga.",
+      "hours": "",
+      "actionLinks": [],
+      "lastVerified": "2026-08",
+      "description": "Get free emergency food Sundays and Wednesdays, 3pm-4pm, at the white door on the side of the building. First time, bring ID and proof of address for your household (a photo on your phone is fine), but you'll still get food even without it.",
+      "isPublished": true,
+      "isActive": true,
+      "phone": "617-567-5926",
+      "url": "https://www.stmaryscenterma.org/crossroads",
+      "highlights": "Get emergency food, ID not required, Get food help",
+      "serviceChips": [
+        "Get emergency food",
+        "ID not required",
+        "Get food help"
+      ],
+      "hoursEs": null,
+      "hoursRows": [
+        {
+          "day": "Sunday",
+          "time": "3pm-4pm"
+        },
+        {
+          "day": "Wednesday",
+          "time": "3pm-4pm"
+        }
+      ]
+    },
+    "patch": {
+      "description": "Get free groceries on Sundays and Wednesdays, 3pm-4pm, through the white door on the side of the building at 56 Havre Street.",
+      "summaryEs": "Reciba alimentos gratis los domingos y miércoles, de 3pm a 4pm, por la puerta blanca al costado del edificio en 56 Havre Street.",
+      "services": [
+        "Get emergency food",
+        "Get food help"
+      ],
+      "lastVerified": "2026-12",
+      "serviceChips": [
+        "Get emergency food",
+        "Get food help"
+      ],
+      "highlights": "Get emergency food, Get food help"
+    },
+    "sources": [
+      "https://www.foodhelpline.org/resources/our-daily-bread-food-pantry-at-crossroads-family-center",
+      "https://www.foodhelpline.org/regions/east_boston"
+    ],
+    "note": "Public food-access directory corroborates pickup hours/address/phone and side entrance; remove unconfirmed ID/address requirements and exception.",
+    "reviewedOn": "2026-12-05"
+  },
+  {
+    "id": "vlcPsxj2UaqtQJv6DIjB",
+    "title": "Consulate General of Peru — Boston",
+    "before": {
+      "address": "20 Park Plaza, Suite 511, Boston, MA 02116",
+      "services": [
+        "Get a Peruvian passport",
+        "Get or renew my Peruvian DNI",
+        "Get help with Peruvian documents"
+      ],
+      "summaryEs": "Ayuda con documentos peruanos como pasaportes, identificaciones (DNI) y otros trámites consulares. Puede hacer una cita en línea o llamar para pedir ayuda.",
+      "hours": "",
+      "actionLinks": [],
+      "lastVerified": "2026-08",
+      "description": "Get help with Peruvian documents like passports, national IDs (DNI), and other consular services. You can make an appointment online or call for help.",
+      "isPublished": true,
+      "isActive": true,
+      "phone": "617-338-2227",
+      "url": "https://www.gob.pe/consulado-del-peru-en-boston",
+      "hoursEs": "Lunes-viernes 8:30am-3pm; la mayoría de los trámites necesitan cita",
+      "hoursRows": [
+        {
+          "day": "Monday-Friday",
+          "time": "8:30am-3pm; most services need an appointment"
+        }
+      ]
+    },
+    "patch": {
+      "hoursRows": [],
+      "hoursEs": "",
+      "lastVerified": "2026-12"
+    },
+    "sources": [
+      "https://www.gob.pe/consulado-del-peru-en-boston"
+    ],
+    "note": "Browser confirms active services, online appointment route, address and phone. Remove hours not shown on reviewed official page.",
+    "reviewedOn": "2026-12-05"
+  },
+  {
+    "id": "xNjwFMQNy9PdEXHOtmtt",
+    "title": "East Boston ABCD APAC",
+    "before": {
+      "address": "21 Meridian St, East Boston, MA 02128",
+      "services": [
+        "Get fuel help",
+        "Get tax help",
+        "Get cheaper transit"
+      ],
+      "summaryEs": "Reciba ayuda con facturas de calefacción, beneficios de comida, impuestos y papeles de ciudadanía. También le ayudan a conseguir un pase de MBTA más barato. La ayuda con calefacción es de noviembre a abril.",
+      "hours": "",
+      "actionLinks": [],
+      "lastVerified": "2026-08",
+      "description": "Get help with heating bills, food benefits, taxes, and citizenship papers. They also help you get a cheaper MBTA pass. Heating help runs from November to April.",
+      "isPublished": true,
+      "isActive": true,
+      "phone": "617-567-8857",
+      "url": "https://bostonabcd.org/location/east-boston-apac/",
+      "hoursEs": null,
+      "hoursRows": [
+        {
+          "day": "Walk-in Wednesday",
+          "time": "10am-12:30pm"
+        }
+      ]
+    },
+    "patch": {
+      "hours": "Monday 11am-5pm; Tuesday-Friday 9am-5pm",
+      "hoursEs": "Lunes 11am-5pm; martes-viernes 9am-5pm",
+      "lastVerified": "2026-12",
+      "hoursRows": []
+    },
+    "sources": [
+      "https://bostonabcd.org/location/east-boston-apac/",
+      "https://bostonabcd.org/service/fuel-assistance/",
+      "https://www.mass.gov/info-details/home-energy-assistance"
+    ],
+    "note": "Services and heating season confirmed; replace unsupported Walk-in Wednesday row with official office hours.",
+    "reviewedOn": "2026-12-05"
+  },
+  {
+    "id": "yZm4YeBksjz9am97cMn2",
+    "title": "Salvation Army of Chelsea/East Boston",
+    "before": {
+      "address": "258 Chestnut St, Chelsea, MA 02150",
+      "services": [
+        "Get groceries",
+        "After-school program",
+        "Get holiday help"
+      ],
+      "summaryEs": "Reciba alimentos gratis con cita. Llame para confirmar el horario antes de ir; las páginas del proveedor muestran horarios diferentes. La despensa atiende a Chelsea, East Boston, Revere, Everett, Charlestown y Winthrop. Llame para hacer cita y preguntar por artículos para bebés, programas juveniles y ayuda de fiestas; la disponibilidad e inscripción varían.",
+      "hours": "Pantry by appointment; call to confirm pickup time",
+      "actionLinks": [],
+      "lastVerified": "2026-08",
+      "description": "Get free groceries by appointment. Call to confirm pickup times before visiting; the provider’s pages list conflicting schedules. The pantry serves Chelsea, East Boston, Revere, Everett, Charlestown, and Winthrop. Call to arrange a visit and ask about baby supplies, youth programs, and holiday assistance; availability and registration rules vary.",
+      "isPublished": true,
+      "isActive": true,
+      "phone": "617-884-0260",
+      "url": "https://easternusa.salvationarmy.org/massachusetts/chelsea/",
+      "hoursEs": "Despensa con cita; llame para confirmar el horario",
+      "hoursRows": [
+        {
+          "day": "Monday-Thursday: Office",
+          "time": "9am-2pm"
+        }
+      ]
+    },
+    "patch": {
+      "description": "Get groceries by appointment through the Chelsea/East Boston food pantry. Call 617-884-0260 to register and arrange pickup. The organization also provides youth programs and holiday assistance.",
+      "summaryEs": "Reciba alimentos con cita mediante la despensa de Chelsea/East Boston. Llame al 617-884-0260 para inscribirse y coordinar la recogida. La organización también ofrece programas para jóvenes y ayuda durante las fiestas.",
+      "lastVerified": "2026-12"
+    },
+    "sources": [
+      "https://easternusa.salvationarmy.org/massachusetts/chelsea/"
+    ],
+    "note": "Provider confirms pantry by appointment, contact/location, youth and holiday support. Keep appointment instruction without selecting conflicting pickup hours.",
+    "reviewedOn": "2026-12-05"
+  },
+  {
+    "id": "ymIbwM4XbrUb9bVZkVI6",
+    "title": "Consulate General of the Dominican Republic — Boston",
+    "before": {
+      "address": "20 Park Plaza, Suite 601, Boston, MA 02116",
+      "services": [
+        "Get a Dominican passport",
+        "Get or renew my Dominican cédula",
+        "Get help with Dominican documents"
+      ],
+      "summaryEs": "Ayuda con documentos dominicanos como pasaportes, cédulas y otros trámites consulares. Llame antes de ir para preguntar qué papeles llevar.",
+      "hours": "Monday-Friday 9am-4:30pm",
+      "actionLinks": [],
+      "lastVerified": "2026-08",
+      "description": "Get help with Dominican documents like passports, national IDs (cédula), and other consular services. Call before you go to ask which papers to bring.",
+      "isPublished": true,
+      "isActive": true,
+      "phone": "617-482-8121",
+      "url": "https://usa.mirex.gob.do/consular/boston/",
+      "hoursEs": "Lunes-viernes 9am-4:30pm",
+      "hoursRows": null
+    },
+    "patch": {
+      "address": "891 Centre Street, 4th Floor, Jamaica Plain, MA 02130",
+      "hours": "",
+      "hoursEs": "",
+      "lastVerified": "2026-12"
+    },
+    "sources": [
+      "https://usa.mirex.gob.do/consular/boston/",
+      "https://usa.mirex.gob.do/consular/boston/contacto/"
+    ],
+    "note": "Official site lists Jamaica Plain address; remove old hours unless confirmed.",
+    "reviewedOn": "2026-12-05"
+  },
+  {
+    "id": "zWD5bDlxTgckNSQCX55X",
+    "title": "MA Department of Unemployment Assistance",
+    "before": {
+      "address": "2 Avenue de Lafayette, Boston, MA 02111",
+      "services": [
+        "Apply for unemployment benefits"
+      ],
+      "summaryEs": "Reciba dinero por un tiempo corto si perdió su trabajo. Necesita permiso de trabajo para calificar. Solicite en línea.",
+      "hours": "By appointment only; Monday-Friday 8:30am-4:30pm",
+      "actionLinks": [
+        {
+          "labelEn": "Apply for unemployment benefits online",
+          "url": "https://www.mass.gov/how-to/apply-for-unemployment-insurance-benefits",
+          "labelEs": "Solicite beneficios de desempleo en línea"
+        }
+      ],
+      "lastVerified": "2026-08",
+      "description": "Get money for a short time if you lost your job. You need a work permit to qualify. Apply online.",
+      "isPublished": true,
+      "isActive": true,
+      "phone": "877-626-6800",
+      "url": "https://www.mass.gov/orgs/department-of-unemployment-assistance",
+      "hoursEs": null,
+      "hoursRows": null
+    },
+    "patch": {
+      "description": "Apply online for temporary unemployment benefits if you lost your job. Eligibility depends on your work history and other state requirements. In-person help at the Boston Re-Employment Center requires an appointment.",
+      "summaryEs": "Solicite en línea beneficios temporales de desempleo si perdió su trabajo. La elegibilidad depende de su historial laboral y otros requisitos estatales. La ayuda presencial en el Boston Re-Employment Center requiere cita.",
+      "hours": "Phone: Monday-Thursday 8:30am-4:30pm; in person by appointment: Monday-Friday 8:30am-4:30pm",
+      "hoursEs": "Teléfono: lunes-jueves 8:30am-4:30pm; presencial con cita: lunes-viernes 8:30am-4:30pm",
+      "lastVerified": "2026-12"
+    },
+    "sources": [
+      "https://www.mass.gov/info-details/make-an-appointment-with-dua",
+      "https://www.mass.gov/how-to/apply-for-unemployment-insurance-benefits"
+    ],
+    "note": "Official page distinguishes Mon-Thu phone service and Mon-Fri in-person appointments. Replace overly narrow work-permit statement with eligibility review.",
+    "reviewedOn": "2026-12-05"
+  },
+  {
+    "id": "0sI8kWx3c3RWLKRzTMlP",
+    "title": "Consulate General of El Salvador — East Boston",
+    "before": {
+      "eventLink": "https://consuladoelsalvadorenusa.us/boston/",
+      "address": "",
+      "services": [
+        "Get a Salvadoran passport",
+        "Get or renew my DUI",
+        "Get help with Salvadoran documents"
+      ],
+      "summaryEs": "Reciba ayuda con documentos salvadoreños como pasaportes, documentos de identidad (DUI) y otros servicios consulares. Puede hacer una cita en línea o llamar para recibir ayuda.",
+      "hours": "Monday-Friday 8am-4pm (office); Monday-Friday 6am-6pm (phone); Saturday-Sunday 8am-12pm (phone)",
+      "actionLinks": [],
+      "lastVerified": "2026-08",
+      "description": "Get help with Salvadoran documents like passports, national IDs (DUI), and other consular services. You can make an appointment online or call for help.",
+      "isPublished": true,
+      "isActive": true,
+      "phone": "1-888-301-1130",
+      "url": "https://consuladoelsalvadorenusa.us/boston/",
+      "hoursEs": null,
+      "hoursRows": null
+    },
+    "patch": {
+      "url": "https://portalcitas.rree.gob.sv/",
+      "address": "46 Bennington Street, East Boston, MA 02128",
+      "hours": "",
+      "hoursEs": "",
+      "lastVerified": "2026-12",
+      "eventLink": "https://portalcitas.rree.gob.sv/"
+    },
+    "sources": [
+      "https://www.transparencia.gob.sv/institutions/rree/documents/509120/download",
+      "https://rree.gob.sv/contactanos/",
+      "https://www.transparencia.gob.sv/institutions/rnpn/services/5085.pdf"
+    ],
+    "note": "Replace third-party consulate-lookalike link with official booking portal; official directories corroborate address and virtual assistance. Remove unconfirmed combined office/phone hours.",
+    "reviewedOn": "2026-12-05"
+  }
+]

@@ -1,0 +1,45 @@
+[
+  {
+    "id": "7CsAmPepfWdAFnYUL5XL",
+    "title": "988 Suicide & Crisis Lifeline",
+    "before": {
+      "description": "Call or text 988 anytime for free, private support if you feel sad, stressed, or in crisis. You can get help in Spanish.",
+      "summaryEs": "Llame o envíe un texto al 988 en cualquier momento para recibir apoyo gratis y confidencial si se siente triste, estresado o en crisis. Puede recibir ayuda en español.",
+      "hours": "Call or text 988 anytime",
+      "hoursEs": null,
+      "lastVerified": "2026-08",
+      "actionLinks": [
+        {
+          "labelEn": "Chat now for crisis support",
+          "url": "https://chat.988lifeline.org/",
+          "labelEs": "Chatee ahora para apoyo en crisis"
+        }
+      ]
+    },
+    "patch": {
+      "description": "Call or text 988 for free support with emotional distress or a crisis, 24 hours a day, every day. Spanish support is available. Conversations are confidential, but not anonymous. Limited information sharing is permitted under the privacy policy, including for safety or legal requirements. See the confidentiality policy for details.",
+      "summaryEs": "Llame o envíe un texto al 988 para recibir apoyo gratis ante angustia emocional o una crisis, las 24 horas, todos los días. Hay apoyo en español. Las conversaciones son confidenciales, pero no anónimas. La política permite compartir información de forma limitada, por ejemplo por seguridad o requisitos legales. Consulte la política de confidencialidad.",
+      "hours": "24 hours a day, 7 days a week, year-round",
+      "hoursEs": "24 horas al día, 7 días a la semana, todo el año",
+      "lastVerified": "2026-11",
+      "actionLinks": [
+        {
+          "labelEn": "Chat now for crisis support",
+          "url": "https://chat.988lifeline.org/",
+          "labelEs": "Chatee ahora para apoyo en crisis"
+        },
+        {
+          "labelEn": "Read the confidentiality policy",
+          "labelEs": "Lea la política de confidencialidad",
+          "url": "https://988lifeline.org/confidentiality/"
+        }
+      ]
+    },
+    "sources": [
+      "https://988lifeline.org/",
+      "https://988lifeline.org/confidentiality/",
+      "https://988lifeline.org/privacy-policy/"
+    ],
+    "note": "Official homepage confirms free 24/7/365 availability. Confidentiality statement updated August 2026 distinguishes confidentiality from anonymity and describes permitted data sharing. English/Spanish wording clarified and policy linked."
+  }
+]
