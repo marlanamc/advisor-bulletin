@@ -1,0 +1,261 @@
+[
+  {
+    "id": "2ARioOYAVid5tF3Jw7PI",
+    "title": "Project Citizenship",
+    "status": "verified",
+    "note": "Provider confirms study materials, interview support and class referrals. Clarify that language support depends on availability and do not promise free classes from referral partners.",
+    "sources": [
+      "https://projectcitizenship.org/apply-with-project-citizenship/become-a-citizen-citizenship-services/",
+      "https://projectcitizenship.org/contact/"
+    ]
+  },
+  {
+    "id": "41UtfHEQqtsi4tMcD29o",
+    "title": "MA State Public Housing",
+    "status": "verified",
+    "note": "State confirms contact, CHAMP and income-based rent. Clarify that waiting times vary.",
+    "sources": [
+      "https://www.mass.gov/orgs/public-housing-programs"
+    ]
+  },
+  {
+    "id": "4ONjF1DgFQ0pG2eCh9l5",
+    "title": "MassHire Metro North Career Center (Chelsea)",
+    "status": "verified",
+    "note": "Provider confirms computers and career counseling, membership orientation and walk-in hours. Remove unsupported printer/phone guarantee and clarify first-Wednesday exception.",
+    "sources": [
+      "https://masshiremncareers.com/jobseekers/getting-started/",
+      "https://masshiremncareers.com/contact/"
+    ]
+  },
+  {
+    "id": "GYzJeniWH0opHwWchmUw",
+    "title": "Eastie Farm",
+    "status": "verified",
+    "note": "Official contact page corrects phone to 0767. Provider confirms SNAP/HIP participation; seasonal updates replace a fixed distribution schedule.",
+    "sources": [
+      "https://eastiefarm.com/contact/",
+      "https://eastiefarm.com/about/",
+      "https://eastiefarm.com/food/"
+    ]
+  },
+  {
+    "id": "Gpa30JCZ52KT3sTtpgtv",
+    "title": "MassLegalHelp",
+    "status": "verified",
+    "note": "Official contact policy says no personal legal advice. Remove MLRI administrative office details from this online-information card.",
+    "sources": [
+      "https://www.masslegalhelp.org/about/contact-us",
+      "https://mlri.org/"
+    ]
+  },
+  {
+    "id": "d7e0iokDWH8Rg3Rangep",
+    "title": "Mass Legal Resource Finder",
+    "status": "verified",
+    "note": "Browser contact page confirms online referral service, not personal legal advice. Remove unrelated MLRI office contact from public card.",
+    "sources": [
+      "https://masslrf.org/en/home",
+      "https://masslrf.org/en/contact-us"
+    ]
+  },
+  {
+    "id": "OxBuTnTY0jKB5LluTMRy",
+    "title": "Roxbury Community College",
+    "status": "verified",
+    "note": "Official admissions page confirms existing phone; current catalog confirms campus across from Roxbury Crossing.",
+    "sources": [
+      "https://rcc.mass.edu/enroll/steps-to-apply/",
+      "https://www.rcc.mass.edu/catalog/current/directions-and-parking/getting-here.html"
+    ]
+  },
+  {
+    "id": "OxkqctNYJZlJkkmH9hKm",
+    "title": "Massachusetts Attorney General’s Office",
+    "status": "verified",
+    "note": "Official office page confirms address/phone; consumer complaint form confirms no individual representation.",
+    "sources": [
+      "https://www.mass.gov/locations/attorney-generals-office-boston",
+      "https://www.mass.gov/files/documents/2018/10/05/Consumer%20Complaint%20CARD%20100218.pdf"
+    ]
+  },
+  {
+    "id": "RZM8G22VAVJ4C9ywlksI",
+    "title": "East Boston ABCD (SNAP Assistance)",
+    "status": "verified",
+    "note": "East Boston APAC explicitly lists SNAP help and its local phone, address and office hours.",
+    "sources": [
+      "https://bostonabcd.org/location/east-boston-apac/",
+      "https://bostonabcd.org/service/food-stampssnap/"
+    ]
+  },
+  {
+    "id": "aql8YOrvxHJErHNBi0z0",
+    "title": "Lawyers for Civil Rights",
+    "status": "verified",
+    "note": "Current BizGrow page confirms free workshops and business legal help.",
+    "sources": [
+      "https://lawyersforcivilrights.org/what-we-do/bizgrow/",
+      "https://lawyersforcivilrights.org/resources"
+    ]
+  },
+  {
+    "id": "mPDgv7Ap1o8vhzYlF5Nh",
+    "title": "Permission to Share Your Case Info (ICE/DHS)",
+    "status": "verified",
+    "note": "Official Spanish Form 60-001 confirms 90-day default unless specified otherwise and revocation through ICE. Clarify limited authorization.",
+    "sources": [
+      "https://www.ice.gov/node/60831",
+      "https://www.ice.gov/file-download/download/public/80510"
+    ]
+  },
+  {
+    "id": "nWNbF0kTMBqkUOnn9BAX",
+    "title": "Boston Housing Authority (State-Assisted Housing)",
+    "status": "verified",
+    "note": "Official BHA 2026 plan confirms main phone; state page confirms income-based public housing rent. State and federal applications must be distinguished.",
+    "sources": [
+      "https://www.bostonhousing.org/en/Applications/Apply-for-Housing.aspx",
+      "https://www.bostonhousing.org/BHA/media/Documents/Annual%20Plan/State%20Plan%202025/final-State-Annual-Plan-submitted-to-EOHLC-013025.pdf",
+      "https://www.mass.gov/orgs/public-housing-programs"
+    ]
+  },
+  {
+    "id": "oFe0iexVA1riSpg1zG2D",
+    "title": "MIRA Coalition",
+    "status": "verified",
+    "note": "Provider confirms free citizenship clinics and office appointments, with dedicated citizenship contact. Do not advertise the past clinic date.",
+    "sources": [
+      "https://miracoalition.org/citizenship/mira-citizenship-application-assistance/",
+      "https://miracoalition.org/resources/immigration-helpline/"
+    ]
+  },
+  {
+    "id": "rhimw0Eete9pY9qKwbOf",
+    "title": "NeighborHealth (formerly East Boston Neighborhood Health Center)",
+    "status": "verified",
+    "note": "Provider confirms location hours, dental primary-care requirement, vision services and access regardless of insurance/ability to pay. Clarify service-specific appointments.",
+    "sources": [
+      "https://www.neighborhealth.com/en/community/east-boston/",
+      "https://www.neighborhealth.com/en/care-and-services/services/",
+      "https://www.neighborhealth.com/en/non-discrimination-notice/",
+      "https://www.neighborhealth.com/en/patients-and-visitors/insurance-options/"
+    ]
+  },
+  {
+    "id": "xY4Cpj9SJn6Ml4AZ82Lw",
+    "title": "Metrolist",
+    "status": "verified",
+    "note": "Current page lists Housing department phone and directs listing-specific questions to property managers; replace legacy number.",
+    "sources": [
+      "https://www.boston.gov/metrolist"
+    ]
+  },
+  {
+    "id": "XrFRTpcTXKObO9GbwtGj",
+    "title": "East Boston Adult Family Shelter (formerly Crossroads Family Center)",
+    "status": "verified",
+    "note": "State confirms shelter application route; provider confirms pantry serves community. Remove universal pantry eligibility promise; pantry rules remain in separate call follow-up.",
+    "sources": [
+      "https://www.stmaryscenterma.org/crossroads",
+      "https://www.mass.gov/how-to/review-eligibility-apply-for-emergency-assistance-ea-family-shelter"
+    ]
+  },
+  {
+    "id": "yZm4YeBksjz9am97cMn2",
+    "title": "Salvation Army of Chelsea/East Boston",
+    "status": "needs-confirmation",
+    "note": "Provider pages conflict on pantry times: service page says Tue/Thu 10am–1pm; branch footer says Thursday 9am–noon, with registration Mon–Wed 9am–noon. Appointment requirement and office hours confirmed. Call for current pantry schedule, baby supplies and youth age limits.",
+    "sources": [
+      "https://easternusa.salvationarmy.org/massachusetts/chelsea/",
+      "https://easternusa.salvationarmy.org/massachusetts/chelsea/alleviate-hunger",
+      "https://easternusa.salvationarmy.org/massachusetts/boston-holiday-help/"
+    ]
+  },
+  {
+    "id": "e7aGhmTIECOBwS3KlAjp",
+    "title": "La Comunidad",
+    "status": "needs-confirmation",
+    "note": "Published services confirm immigration, tax/translation and adult classes, but no fee schedule or current youth program. Replace unsupported promises with current service list; call for fees/youth details.",
+    "sources": [
+      "https://lacomunidadinc.org/services-servicios",
+      "https://lacomunidadinc.org/contact-us%2Fcontactanos"
+    ]
+  },
+  {
+    "id": "FdXxAGjLxT1AjhqycvTB",
+    "title": "East Boston ABCD Mobile Food Pop‑Ups",
+    "status": "needs-confirmation",
+    "note": "Current local APAC contact confirmed. Monthly pop-up operation and eligibility remain unconfirmed; direct inquiries to the published local office.",
+    "sources": [
+      "https://bostonabcd.org/location/east-boston-apac/",
+      "https://bostonabcd.org/service_categories/food/"
+    ]
+  },
+  {
+    "id": "ftfx4zJIL11IfQjhSKIo",
+    "title": "East Boston Community Council",
+    "status": "needs-confirmation",
+    "note": "State ORI directory confirms phone and 282 Meridian address. Replace suspect website links with the state listing; call to confirm legitimate website and current classes.",
+    "sources": [
+      "https://www.mass.gov/info-details/ori-community-partners-directory"
+    ]
+  },
+  {
+    "id": "3Z4kOOvc9CKKrCjKvF5u",
+    "title": "BCYF Paris Street",
+    "status": "needs-confirmation",
+    "note": "Call to confirm food pickup is walk-in and whether bags are needed; April YMCA flyer lists Tuesday/Friday noon–2pm.",
+    "sources": [
+      "https://www.boston.gov/departments/boston-centers-youth-families/bcyf-paris-street",
+      "https://ymcaboston.org/wp-content/uploads/2026/04/YMCA-of-Greater-Boston-Grocery-Bag-Distribution-Program.pdf"
+    ]
+  },
+  {
+    "id": "9uBbhgwh5IMrGoq7DSDB",
+    "title": "YMCA Grocery Bag Distribution",
+    "status": "needs-confirmation",
+    "note": "Call for current recurring pickup schedules and appointment rules. The April 2026 flyer is available, but the current food-access page emphasizes weekly mobile-market schedules.",
+    "sources": [
+      "https://ymcaboston.org/community-and-food-access/food-access/",
+      "https://ymcaboston.org/wp-content/uploads/2026/04/YMCA-of-Greater-Boston-Grocery-Bag-Distribution-Program.pdf"
+    ]
+  },
+  {
+    "id": "pvlMYEM1KKdB4rmS1j0J",
+    "title": "East Boston Soup Kitchen",
+    "status": "needs-confirmation",
+    "note": "Provider confirms Tuesday service but not all three time windows, phone, or intake documentation rules. Call to confirm.",
+    "sources": [
+      "https://www.ebcsk.org/",
+      "https://www.ebcsk.org/about"
+    ]
+  },
+  {
+    "id": "rVB5pS7wdbfg2YFq5xnN",
+    "title": "East Boston Adult Family Shelter - Our Daily Bread Pantry",
+    "status": "needs-confirmation",
+    "note": "Call for pantry days/hours, ID/address rules and exceptions; current provider page gives no intake schedule.",
+    "sources": [
+      "https://www.stmaryscenterma.org/crossroads"
+    ]
+  },
+  {
+    "id": "e8ZdCGj1ws7PIWJQpfLJ",
+    "title": "Neighborhood of Affordable Housing (NOAH)",
+    "status": "needs-confirmation",
+    "note": "Call for current office hours and walk-in/appointment policy; contact page confirms phone/address but omits hours.",
+    "sources": [
+      "https://noahcdc.org/contact"
+    ]
+  },
+  {
+    "id": "7CsAmPepfWdAFnYUL5XL",
+    "title": "988 Suicide & Crisis Lifeline",
+    "status": "needs-confirmation",
+    "note": "Directory confirms identity and service channels but does not substantiate the full privacy/availability wording. Administrative policy review remains; do not use the crisis line for directory-maintenance questions.",
+    "sources": [
+      "https://988lifeline.org/"
+    ]
+  }
+]

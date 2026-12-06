@@ -101,7 +101,7 @@ export class AdminDraftMethods {
             else await setDoc(ref, { ...data, postedBy: this.getAuthPostedBy(), createdAt: serverTimestamp(), datePosted: serverTimestamp() });
             this.draftId = ref.id;
             this.draftDirty = this.draftVersion !== version;
-            this.showTemporaryMessage('Draft saved.', 'success');
+            this.showTemporaryMessage('Saved to My Drafts. Only you can see it.', 'success');
         } catch (error) {
             this.showTemporaryMessage(error.message || 'Unable to save draft. Please try again.', 'error');
         } finally {
@@ -113,11 +113,15 @@ export class AdminDraftMethods {
     async openPrivateDraft(id) {
         if (this.isSubmitting) return;
         if (this.draftDirty && !window.confirm('Discard unsaved changes and open this draft?')) return;
+        this.isSubmitting = true;
+        let restoringForm = false;
         try {
             const snapshot = await getDoc(doc(db, 'bulletins', id));
             const draft = snapshot.data();
             if (!draft?.privateDraft || draft.authorUid !== auth.currentUser?.uid) throw new Error('Draft is unavailable.');
             this.resetForm({ stayOnCreate: true });
+            restoringForm = true;
+            this.draftId = id;
             this.showTab('post');
             this.contentMode = draft.draftData.mode;
             this.contentType = this.contentMode === 'resource' ? 'resource' : 'post';
@@ -160,7 +164,12 @@ export class AdminDraftMethods {
             this.setSubmitButtonLabel('Publish');
             document.getElementById('cxTitle')?.focus();
         } catch (error) {
+            // Never leave a partially restored form publishable as a new post.
+            // The original private draft remains untouched in Firestore.
+            if (restoringForm) this.resetForm({ stayOnCreate: true });
             this.showTemporaryMessage(error.message || 'Unable to open draft.', 'error');
+        } finally {
+            this.isSubmitting = false;
         }
     }
 

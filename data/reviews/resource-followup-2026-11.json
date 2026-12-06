@@ -1,0 +1,438 @@
+[
+  {
+    "id": "2ARioOYAVid5tF3Jw7PI",
+    "title": "Project Citizenship",
+    "before": {
+      "description": "Get free help applying for U.S. citizenship: filling out forms, practicing for the test, and connecting you to free English classes. Staff speak Spanish and other languages.",
+      "summaryEs": "Reciba ayuda gratuita para solicitar la ciudadanía: llenar formularios, practicar para el examen y conectarlo con clases de inglés gratis. El personal habla español y otros idiomas.",
+      "lastVerified": "2026-08"
+    },
+    "patch": {
+      "description": "Get free help applying for U.S. citizenship, including forms, study materials, interview preparation, and referrals to English and civics classes. Multilingual support is available when staffing allows. Call for an eligibility screening.",
+      "summaryEs": "Reciba ayuda gratis para solicitar la ciudadanía estadounidense: formularios, materiales de estudio, preparación para la entrevista y referencias a clases de inglés y educación cívica. El apoyo en otros idiomas depende de la disponibilidad del personal. Llame para una evaluación de elegibilidad.",
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://projectcitizenship.org/apply-with-project-citizenship/become-a-citizen-citizenship-services/",
+      "https://projectcitizenship.org/contact/"
+    ],
+    "note": "Provider confirms study materials, interview support and class referrals. Clarify that language support depends on availability and do not promise free classes from referral partners."
+  },
+  {
+    "id": "41UtfHEQqtsi4tMcD29o",
+    "title": "MA State Public Housing",
+    "before": {
+      "address": "100 Cambridge Street, Boston, MA 02114",
+      "description": "Apply for low-cost apartments for families, older adults, and people with disabilities. Rent is based on income. One form (CHAMP) covers the whole state, so expect a long wait.",
+      "summaryEs": "Solicite apartamentos de bajo costo para familias, personas mayores y personas con discapacidad. La renta depende de sus ingresos. Una sola solicitud (CHAMP) sirve para todo el estado, así que espere una espera larga.",
+      "lastVerified": "2026-08"
+    },
+    "patch": {
+      "address": "100 Cambridge Street, Suite 300, Boston, MA 02114",
+      "description": "Apply through CHAMP for state-funded apartments for eligible families, older adults, and people with disabilities. Rent is based on income. You can select multiple local housing authorities on one application. Waiting times vary by location and household circumstances.",
+      "summaryEs": "Solicite por CHAMP apartamentos financiados por el estado para familias, adultos mayores y personas con discapacidades que sean elegibles. La renta depende de los ingresos. Puede seleccionar varias autoridades de vivienda en una solicitud. La espera varía según el lugar y las circunstancias del hogar.",
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://www.mass.gov/orgs/public-housing-programs"
+    ],
+    "note": "State confirms contact, CHAMP and income-based rent. Clarify that waiting times vary."
+  },
+  {
+    "id": "4ONjF1DgFQ0pG2eCh9l5",
+    "title": "MassHire Metro North Career Center (Chelsea)",
+    "before": {
+      "description": "Get free help looking for a job. You can use computers, printers, and phones there for free, and talk to a job counselor. Just walk in.",
+      "summaryEs": "Reciba ayuda gratis para buscar trabajo. Puede usar computadoras, impresoras y teléfonos gratis, y hablar con un consejero de empleo. Puede llegar sin cita.",
+      "hours": "Monday-Thursday 10am-4pm; Friday online only",
+      "hoursEs": null,
+      "highlights": "Find a job program, Use free computers, Talk to a job counselor",
+      "services": [
+        "Find a job program",
+        "Use free computers",
+        "Talk to a job counselor"
+      ],
+      "serviceChips": [
+        "Find a job program",
+        "Use free computers",
+        "Talk to a job counselor"
+      ],
+      "lastVerified": ""
+    },
+    "patch": {
+      "description": "Get job-search help, use the resource library computers, and access career counseling and workshops. Contact the career center to register for an orientation or appointment. Chelsea walk-in hours are Monday-Thursday, 10am-4pm; the office closes at 3:30pm on the first Wednesday of each month.",
+      "summaryEs": "Reciba ayuda para buscar trabajo, use las computadoras del centro y acceda a orientación laboral y talleres. Contacte al centro para inscribirse en una orientación o cita. En Chelsea atienden sin cita de lunes a jueves, 10am-4pm; el primer miércoles de cada mes cierran a las 3:30pm.",
+      "hours": "Monday-Thursday 10am-4pm; first Wednesday closes 3:30pm; Friday remote services only",
+      "hoursEs": "Lunes-jueves 10am-4pm; primer miércoles cierra 3:30pm; viernes solo servicios remotos",
+      "highlights": "Find a job program, Talk to a job counselor",
+      "services": [
+        "Find a job program",
+        "Talk to a job counselor"
+      ],
+      "serviceChips": [
+        "Find a job program",
+        "Talk to a job counselor"
+      ],
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://masshiremncareers.com/jobseekers/getting-started/",
+      "https://masshiremncareers.com/contact/"
+    ],
+    "note": "Provider confirms computers and career counseling, membership orientation and walk-in hours. Remove unsupported printer/phone guarantee and clarify first-Wednesday exception."
+  },
+  {
+    "id": "GYzJeniWH0opHwWchmUw",
+    "title": "Eastie Farm",
+    "before": {
+      "phone": "617-419-0787",
+      "description": "Get free or low-cost fruits and vegetables. Bring your own bags if you can. They accept SNAP and HIP benefits.",
+      "summaryEs": "Consiga frutas y verduras gratis o a bajo costo. Traiga sus propias bolsas si puede. Aceptan beneficios de SNAP y HIP.",
+      "hours": "",
+      "hoursEs": "Los días y horarios de distribución varían según la temporada. Envíe un mensaje de texto con \"comida\" al (617) 207-6545 o visite el sitio web para conocer el horario actual.",
+      "lastVerified": "2026-08"
+    },
+    "patch": {
+      "phone": "617-419-0767",
+      "description": "Find free or low-cost produce through seasonal food programs. Eastie Farm accepts SNAP and participates in HIP. Text Food or Comida to 617-207-6545 for current food-distribution updates, or call the farm for program details.",
+      "summaryEs": "Encuentre frutas y verduras gratis o de bajo costo por programas de temporada. Eastie Farm acepta SNAP y participa en HIP. Envíe Food o Comida al 617-207-6545 para recibir novedades de distribución, o llame para detalles de los programas.",
+      "hours": "Distribution days and times vary by season; text Food or Comida to 617-207-6545 for updates",
+      "hoursEs": "Los días y horarios de distribución varían por temporada; envíe Food o Comida al 617-207-6545 para novedades",
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://eastiefarm.com/contact/",
+      "https://eastiefarm.com/about/",
+      "https://eastiefarm.com/food/"
+    ],
+    "note": "Official contact page corrects phone to 0767. Provider confirms SNAP/HIP participation; seasonal updates replace a fixed distribution schedule."
+  },
+  {
+    "id": "Gpa30JCZ52KT3sTtpgtv",
+    "title": "MassLegalHelp",
+    "before": {
+      "phone": "617-357-0700",
+      "address": "40 Court Street, Suite 700, Boston, MA 02108",
+      "lastVerified": "2026-08"
+    },
+    "patch": {
+      "phone": "",
+      "address": "",
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://www.masslegalhelp.org/about/contact-us",
+      "https://mlri.org/"
+    ],
+    "note": "Official contact policy says no personal legal advice. Remove MLRI administrative office details from this online-information card."
+  },
+  {
+    "id": "d7e0iokDWH8Rg3Rangep",
+    "title": "Mass Legal Resource Finder",
+    "before": {
+      "phone": "617-357-0700",
+      "address": "40 Court Street, Suite 700, Boston, MA 02108",
+      "lastVerified": "2026-08"
+    },
+    "patch": {
+      "phone": "",
+      "address": "",
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://masslrf.org/en/home",
+      "https://masslrf.org/en/contact-us"
+    ],
+    "note": "Browser contact page confirms online referral service, not personal legal advice. Remove unrelated MLRI office contact from public card."
+  },
+  {
+    "id": "OxBuTnTY0jKB5LluTMRy",
+    "title": "Roxbury Community College",
+    "before": {
+      "lastVerified": null
+    },
+    "patch": {
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://rcc.mass.edu/enroll/steps-to-apply/",
+      "https://www.rcc.mass.edu/catalog/current/directions-and-parking/getting-here.html"
+    ],
+    "note": "Official admissions page confirms existing phone; current catalog confirms campus across from Roxbury Crossing."
+  },
+  {
+    "id": "OxkqctNYJZlJkkmH9hKm",
+    "title": "Massachusetts Attorney General’s Office",
+    "before": {
+      "lastVerified": "2026-08"
+    },
+    "patch": {
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://www.mass.gov/locations/attorney-generals-office-boston",
+      "https://www.mass.gov/files/documents/2018/10/05/Consumer%20Complaint%20CARD%20100218.pdf"
+    ],
+    "note": "Official office page confirms address/phone; consumer complaint form confirms no individual representation."
+  },
+  {
+    "id": "RZM8G22VAVJ4C9ywlksI",
+    "title": "East Boston ABCD (SNAP Assistance)",
+    "before": {
+      "phone": "617-298-2045",
+      "address": "",
+      "hours": "",
+      "hoursEs": null,
+      "lastVerified": "2026-08"
+    },
+    "patch": {
+      "phone": "617-567-8857",
+      "address": "21 Meridian Street, East Boston, MA 02128",
+      "hours": "Monday 11am-5pm; Tuesday-Friday 9am-5pm",
+      "hoursEs": "Lunes 11am-5pm; martes-viernes 9am-5pm",
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://bostonabcd.org/location/east-boston-apac/",
+      "https://bostonabcd.org/service/food-stampssnap/"
+    ],
+    "note": "East Boston APAC explicitly lists SNAP help and its local phone, address and office hours."
+  },
+  {
+    "id": "aql8YOrvxHJErHNBi0z0",
+    "title": "Lawyers for Civil Rights",
+    "before": {
+      "lastVerified": "2026-08"
+    },
+    "patch": {
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://lawyersforcivilrights.org/what-we-do/bizgrow/",
+      "https://lawyersforcivilrights.org/resources"
+    ],
+    "note": "Current BizGrow page confirms free workshops and business legal help."
+  },
+  {
+    "id": "mPDgv7Ap1o8vhzYlF5Nh",
+    "title": "Permission to Share Your Case Info (ICE/DHS)",
+    "before": {
+      "description": "Sign this form so your family or a lawyer can ask the government about your immigration case. You choose to sign, you do not have to. It lasts 90 days and you can cancel it.",
+      "summaryEs": "Firme este formulario para que su familia o un abogado pueda preguntar al gobierno sobre su caso de inmigración. Usted decide si lo firma, no está obligado. Dura 90 días y puede cancelarlo.",
+      "lastVerified": null
+    },
+    "patch": {
+      "description": "This optional form authorizes ICE/DHS to share specified case information with a person you name. It generally lasts 90 days from signing unless you specify otherwise. You can revoke it by contacting ICE’s Privacy Office or the ICE office handling the case; written confirmation may be required.",
+      "summaryEs": "Este formulario voluntario autoriza a ICE/DHS a compartir información específica del caso con la persona que usted indique. Generalmente dura 90 días desde la firma, salvo que indique otra cosa. Puede revocarlo contactando a la Oficina de Privacidad de ICE o la oficina que lleva el caso; pueden pedir confirmación por escrito.",
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://www.ice.gov/node/60831",
+      "https://www.ice.gov/file-download/download/public/80510"
+    ],
+    "note": "Official Spanish Form 60-001 confirms 90-day default unless specified otherwise and revocation through ICE. Clarify limited authorization."
+  },
+  {
+    "id": "nWNbF0kTMBqkUOnn9BAX",
+    "title": "Boston Housing Authority (State-Assisted Housing)",
+    "before": {
+      "description": "Apply for low-cost housing in Boston. Rent is based on your income. Families with different immigration statuses can apply.",
+      "summaryEs": "Solicite vivienda de bajo costo en Boston. El alquiler se basa en sus ingresos. Las familias con diferentes estatus migratorios pueden solicitarla.",
+      "lastVerified": "2026-08"
+    },
+    "patch": {
+      "description": "Apply for state-assisted public housing in Boston through CHAMP. Rent is based on income, and households with different immigration statuses can apply. Federal housing uses a separate application and different eligibility rules.",
+      "summaryEs": "Solicite vivienda pública estatal en Boston por CHAMP. La renta depende de los ingresos y pueden solicitar hogares con diferentes estatus migratorios. La vivienda federal tiene otra solicitud y diferentes requisitos.",
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://www.bostonhousing.org/en/Applications/Apply-for-Housing.aspx",
+      "https://www.bostonhousing.org/BHA/media/Documents/Annual%20Plan/State%20Plan%202025/final-State-Annual-Plan-submitted-to-EOHLC-013025.pdf",
+      "https://www.mass.gov/orgs/public-housing-programs"
+    ],
+    "note": "Official BHA 2026 plan confirms main phone; state page confirms income-based public housing rent. State and federal applications must be distinguished."
+  },
+  {
+    "id": "oFe0iexVA1riSpg1zG2D",
+    "title": "MIRA Coalition",
+    "before": {
+      "description": "Get immigration information and referrals through MIRA’s non-emergency helpline. Leave a voicemail or schedule a callback; staff aim to respond within three business days. The helpline does not provide individual legal advice or representation. Ask MIRA about citizenship assistance.",
+      "summaryEs": "Obtenga información y referencias de inmigración por la línea de MIRA, que no es de emergencias. Deje un mensaje o programe una llamada; intentan responder en tres días hábiles. La línea no da asesoría legal individual ni representación. Pregunte por ayuda con ciudadanía.",
+      "lastVerified": "2026-08"
+    },
+    "patch": {
+      "description": "Get immigration information and referrals through MIRA’s non-emergency helpline; it does not provide individual legal advice or representation. MIRA separately offers free citizenship application help by appointment or at clinics. For citizenship assistance, call or text 617-681-5480 before visiting.",
+      "summaryEs": "Obtenga información y referencias por la línea de MIRA, que no es de emergencias ni da asesoría legal individual o representación. Por separado, MIRA ofrece ayuda gratis con solicitudes de ciudadanía mediante cita o clínicas. Para ciudadanía, llame o envíe texto al 617-681-5480 antes de ir.",
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://miracoalition.org/citizenship/mira-citizenship-application-assistance/",
+      "https://miracoalition.org/resources/immigration-helpline/"
+    ],
+    "note": "Provider confirms free citizenship clinics and office appointments, with dedicated citizenship contact. Do not advertise the past clinic date."
+  },
+  {
+    "id": "rhimw0Eete9pY9qKwbOf",
+    "title": "NeighborHealth (formerly East Boston Neighborhood Health Center)",
+    "before": {
+      "description": "Go to the doctor, dentist, or eye doctor. They see everyone, even if you have no insurance and no papers.",
+      "summaryEs": "Vaya al médico, al dentista o al doctor de los ojos. Atienden a todos, aunque no tenga seguro ni papeles.",
+      "hours": "Monday-Friday 8am-5pm; Saturday 8am-2:30pm",
+      "hoursEs": null,
+      "lastVerified": "2026-08"
+    },
+    "patch": {
+      "description": "Get primary care and eye care, with dental care available to people who receive primary care at NeighborHealth. Call to ask about enrollment and appointments. Care is available regardless of insurance or ability to pay; ask about coverage and financial assistance. Hours vary by department.",
+      "summaryEs": "Reciba atención médica y de la vista; la atención dental está disponible para quienes reciben atención primaria en NeighborHealth. Llame para consultar inscripción y citas. Ofrecen atención sin importar el seguro o la capacidad de pago; pregunte por cobertura y ayuda financiera. Los horarios varían por departamento.",
+      "hours": "20 Maverick Square: Monday-Friday 8am-5pm; Saturday 8am-2:30pm. Department hours vary; confirm your appointment.",
+      "hoursEs": "20 Maverick Square: lunes-viernes 8am-5pm; sábado 8am-2:30pm. Los horarios varían por departamento; confirme su cita.",
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://www.neighborhealth.com/en/community/east-boston/",
+      "https://www.neighborhealth.com/en/care-and-services/services/",
+      "https://www.neighborhealth.com/en/non-discrimination-notice/",
+      "https://www.neighborhealth.com/en/patients-and-visitors/insurance-options/"
+    ],
+    "note": "Provider confirms location hours, dental primary-care requirement, vision services and access regardless of insurance/ability to pay. Clarify service-specific appointments."
+  },
+  {
+    "id": "xY4Cpj9SJn6Ml4AZ82Lw",
+    "title": "Metrolist",
+    "before": {
+      "phone": "617-635-3321",
+      "description": "Search for affordable homes and apartments in Boston. You can also sign up for emails when new homes become available.",
+      "summaryEs": "Busque casas y apartamentos económicos en Boston. También puede inscribirse para recibir correos electrónicos cuando haya nuevas viviendas disponibles.",
+      "lastVerified": "2026-08"
+    },
+    "patch": {
+      "phone": "617-635-3880",
+      "description": "Search income-restricted homes and apartments in Greater Boston and sign up for new-listing emails. Apply using each listing’s instructions and contact its property manager with application questions. The phone listed here is the city Housing department.",
+      "summaryEs": "Busque viviendas con límites de ingresos en el área de Boston e inscríbase para recibir nuevos anuncios por correo. Siga las instrucciones de cada anuncio y consulte al administrador de la propiedad sobre solicitudes. El teléfono aquí es del Departamento de Vivienda de la ciudad.",
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://www.boston.gov/metrolist"
+    ],
+    "note": "Current page lists Housing department phone and directs listing-specific questions to property managers; replace legacy number."
+  },
+  {
+    "id": "XrFRTpcTXKObO9GbwtGj",
+    "title": "East Boston Adult Family Shelter (formerly Crossroads Family Center)",
+    "before": {
+      "description": "A shelter for families with no home. Call 2-1-1 to get connected to the state's family shelter system. Their food pantry is open to everyone.",
+      "summaryEs": "Un refugio para familias sin hogar. Llame al 2-1-1 para conectarse con el sistema estatal de refugios familiares. Su despensa de comida está abierta para todos.",
+      "lastVerified": "2026-08"
+    },
+    "patch": {
+      "description": "Family shelter and support services at 56 Havre Street. To apply to the state Emergency Assistance family shelter system, use the Housing Help Hub or call 866-584-0653, Monday-Friday, 8am-5pm, excluding state holidays. Eligibility rules apply. The site also operates a community food pantry; call for pantry access details.",
+      "summaryEs": "Refugio y servicios de apoyo para familias en 56 Havre Street. Para solicitar al sistema estatal de refugio familiar de Asistencia de Emergencia, use Housing Help Hub o llame al 866-584-0653, lunes-viernes 8am-5pm, excepto feriados estatales. Hay requisitos de elegibilidad. También hay una despensa comunitaria; llame para detalles de acceso.",
+      "lastVerified": "2026-11"
+    },
+    "sources": [
+      "https://www.stmaryscenterma.org/crossroads",
+      "https://www.mass.gov/how-to/review-eligibility-apply-for-emergency-assistance-ea-family-shelter"
+    ],
+    "note": "State confirms shelter application route; provider confirms pantry serves community. Remove universal pantry eligibility promise; pantry rules remain in separate call follow-up."
+  },
+  {
+    "id": "yZm4YeBksjz9am97cMn2",
+    "title": "Salvation Army of Chelsea/East Boston",
+    "before": {
+      "description": "Get free groceries, baby supplies, and holiday help. They also have a safe after-school program for children from kindergarten to age 13.",
+      "hoursRows": [
+        {
+          "day": "",
+          "time": "Tuesday 10am-1pm (pantry); Thursday 10am-1pm (pantry); Monday-Thursday 9am-2pm (office)"
+        }
+      ],
+      "hours": "",
+      "hoursEs": null,
+      "summaryEs": "Consiga comida, artículos para bebé y ayuda navideña gratis. También tienen un programa seguro después de la escuela para niños desde kínder hasta los 13 años."
+    },
+    "patch": {
+      "description": "Get free groceries by appointment. Call to confirm pickup times before visiting; the provider’s pages list conflicting schedules. The pantry serves Chelsea, East Boston, Revere, Everett, Charlestown, and Winthrop. Call to arrange a visit and ask about baby supplies, youth programs, and holiday assistance; availability and registration rules vary.",
+      "hoursRows": [
+        {
+          "day": "Monday-Thursday: Office",
+          "time": "9am-2pm"
+        }
+      ],
+      "hours": "Pantry by appointment; call to confirm pickup time",
+      "hoursEs": "Despensa con cita; llame para confirmar el horario",
+      "summaryEs": "Reciba alimentos gratis con cita. Llame para confirmar el horario antes de ir; las páginas del proveedor muestran horarios diferentes. La despensa atiende a Chelsea, East Boston, Revere, Everett, Charlestown y Winthrop. Llame para hacer cita y preguntar por artículos para bebés, programas juveniles y ayuda de fiestas; la disponibilidad e inscripción varían."
+    },
+    "sources": [
+      "https://easternusa.salvationarmy.org/massachusetts/chelsea/",
+      "https://easternusa.salvationarmy.org/massachusetts/chelsea/alleviate-hunger",
+      "https://easternusa.salvationarmy.org/massachusetts/boston-holiday-help/"
+    ],
+    "note": "Provider pages conflict on pantry times: service page says Tue/Thu 10am–1pm; branch footer says Thursday 9am–noon, with registration Mon–Wed 9am–noon. Appointment requirement and office hours confirmed. Call for current pantry schedule, baby supplies and youth age limits."
+  },
+  {
+    "id": "e7aGhmTIECOBwS3KlAjp",
+    "title": "La Comunidad",
+    "before": {
+      "description": "Get help with your green card, citizenship, taxes, and translating documents. Immigration help is free or low cost. They also have English classes and youth programs.",
+      "summaryEs": "Reciba ayuda con su green card, la ciudadanía, los impuestos y la traducción de documentos. La ayuda de inmigración es gratis o de bajo costo. También tienen clases de inglés y programas para jóvenes."
+    },
+    "patch": {
+      "description": "Get help with immigration applications, taxes, and document translation. La Comunidad also offers English, citizenship, and adult literacy classes. Call to ask about fees, appointments, and current class schedules.",
+      "summaryEs": "Reciba ayuda con solicitudes de inmigración, impuestos y traducción de documentos. La Comunidad también ofrece clases de inglés, ciudadanía y alfabetización de adultos. Llame para consultar precios, citas y horarios actuales."
+    },
+    "sources": [
+      "https://lacomunidadinc.org/services-servicios",
+      "https://lacomunidadinc.org/contact-us%2Fcontactanos"
+    ],
+    "note": "Published services confirm immigration, tax/translation and adult classes, but no fee schedule or current youth program. Replace unsupported promises with current service list; call for fees/youth details."
+  },
+  {
+    "id": "FdXxAGjLxT1AjhqycvTB",
+    "title": "East Boston ABCD Mobile Food Pop‑Ups",
+    "before": {
+      "phone": "617-208-8677",
+      "description": "Get free groceries from a truck that visits a different spot each month. Call 617-208-8677 for this month's date and place (income limits apply).",
+      "summaryEs": "Consiga comida gratis de un camión que visita un lugar diferente cada mes. Llame al 617-208-8677 para la fecha y el lugar de este mes (aplican límites de ingresos)."
+    },
+    "patch": {
+      "phone": "617-567-8857",
+      "description": "Contact East Boston APAC to ask whether food pop-ups are currently available, where they take place, and what eligibility rules apply. Confirm the date and location before traveling.",
+      "summaryEs": "Contacte a East Boston APAC para preguntar si actualmente hay distribuciones de alimentos, dónde se realizan y cuáles son los requisitos. Confirme fecha y lugar antes de viajar."
+    },
+    "sources": [
+      "https://bostonabcd.org/location/east-boston-apac/",
+      "https://bostonabcd.org/service_categories/food/"
+    ],
+    "note": "Current local APAC contact confirmed. Monthly pop-up operation and eligibility remain unconfirmed; direct inquiries to the published local office."
+  },
+  {
+    "id": "ftfx4zJIL11IfQjhSKIo",
+    "title": "East Boston Community Council",
+    "before": {
+      "url": "https://ebecc.org/",
+      "eventLink": "https://ebecc.org/",
+      "actionLinks": [
+        {
+          "labelEn": "Contact EBCC for immigration help",
+          "url": "https://ebecc.org/contact-us/",
+          "labelEs": "Contacte a EBCC para ayuda de inmigración"
+        }
+      ]
+    },
+    "patch": {
+      "url": "https://www.mass.gov/info-details/ori-community-partners-directory",
+      "eventLink": "https://www.mass.gov/info-details/ori-community-partners-directory",
+      "actionLinks": [
+        {
+          "labelEn": "View state directory listing",
+          "labelEs": "Vea el directorio estatal",
+          "url": "https://www.mass.gov/info-details/ori-community-partners-directory"
+        }
+      ]
+    },
+    "sources": [
+      "https://www.mass.gov/info-details/ori-community-partners-directory"
+    ],
+    "note": "State ORI directory confirms phone and 282 Meridian address. Replace suspect website links with the state listing; call to confirm legitimate website and current classes."
+  }
+]

@@ -18,6 +18,7 @@
  */
 
 import { writeFileSync } from 'node:fs';
+import { pathToFileURL } from 'node:url';
 import { chromium } from '@playwright/test';
 
 const TIMEOUT_MS = 20_000;
@@ -29,6 +30,7 @@ const PAGES = [
     name: 'Student board',
     url: 'https://ebhcsjobboard.web.app/',
     expectedTitle: /Bulletin Board/i,
+    requireLiveFeed: true,
   },
   {
     name: 'Advisor portal login',
@@ -45,11 +47,19 @@ function parseArgs(argv) {
   return args;
 }
 
-async function checkPage(browser, page) {
+export async function checkPage(browser, page) {
   const context = await browser.newContext();
   const tab = await context.newPage();
   const consoleErrors = [];
   const pageErrors = [];
+  const failedRequests = [];
+
+  tab.on('response', (response) => {
+    if (response.status() < 400) return;
+    const url = new URL(response.url());
+    // Exclude query strings: Firestore transport URLs contain session tokens.
+    failedRequests.push({ status: response.status(), url: `${url.origin}${url.pathname}` });
+  });
 
   tab.on('console', (msg) => {
     if (msg.type() === 'error') consoleErrors.push(msg.text().slice(0, 300));
@@ -58,7 +68,7 @@ async function checkPage(browser, page) {
     pageErrors.push(String(err.message || err).slice(0, 300));
   });
 
-  const result = { name: page.name, url: page.url, ok: false, reasons: [], consoleErrors, pageErrors };
+  const result = { name: page.name, url: page.url, ok: false, reasons: [], consoleErrors, pageErrors, failedRequests };
 
   try {
     const response = await tab.goto(page.url, { timeout: TIMEOUT_MS, waitUntil: 'load' });
@@ -68,6 +78,17 @@ async function checkPage(browser, page) {
     }
 
     await tab.waitForTimeout(SETTLE_MS);
+
+    if (page.requireLiveFeed) {
+      try {
+        await tab.waitForFunction(() => window.bulletinBoard?.firestoreServerSnapshotReceived === true,
+          null, { timeout: TIMEOUT_MS });
+        result.liveFeedReceived = true;
+      } catch {
+        result.liveFeedReceived = false;
+        result.reasons.push('No confirmed Firestore server snapshot received');
+      }
+    }
 
     const title = await tab.title();
     result.title = title;
@@ -94,13 +115,23 @@ async function checkPage(browser, page) {
   return result;
 }
 
+export async function checkWithRetry(check) {
+  const first = await check();
+  if (first.ok) return first;
+  const retry = await check();
+  return { ...retry, recoveredOnRetry: retry.ok, firstAttempt: first };
+}
+
 async function main() {
   const args = parseArgs(process.argv.slice(2));
   const browser = await chromium.launch();
 
   const results = [];
   for (const page of PAGES) {
-    results.push(await checkPage(browser, page));
+    // Retry in a fresh context, retaining the original failure for diagnosis.
+    // A persistent error still fails; a brief transport failure is reported as
+    // recovered instead of opening a site-down issue every four hours.
+    results.push(await checkWithRetry(() => checkPage(browser, page)));
   }
   await browser.close();
 
@@ -109,6 +140,7 @@ async function main() {
 
   for (const r of results) {
     console.log(`${r.ok ? 'OK' : 'FAIL'} — ${r.name} (${r.url})`);
+    if (r.recoveredOnRetry) console.log('  - Recovered on retry; first failure retained in report');
     if (!r.ok) r.reasons.forEach((reason) => console.log(`  - ${reason}`));
   }
 
@@ -118,7 +150,7 @@ async function main() {
   }
 }
 
-main().catch((error) => {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) main().catch((error) => {
   console.error('Production health check failed to run:', error.message || error);
   process.exit(1);
 });

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "uegVzotHOvMeJ2fmHVQt",
+    "title": "Center for Educational Documentation",
+    "before": {
+      "description": "They evaluate school papers from other countries for work or college. Costs $80-$130 (less than most services); Spanish and Portuguese papers cost $50 more. Some colleges or jobs require a specific evaluator, so check with your advisor before you pay.",
+      "summaryEs": "Evalúan papeles escolares de otros países para trabajar o ir al college. Cuesta $80-$130 (menos que otros servicios); papeles en español y portugués cuestan $50 más. Algunos colleges o trabajos requieren un evaluador específico, así que consulte con su asesor antes de pagar.",
+      "phone": "617-338-7171"
+    },
+    "patch": {
+      "description": "Have your school records from another country evaluated for work or college. A general evaluation costs $90; course-by-course reports cost $145, or $195 with a GPA. Spanish and Portuguese document interpretation costs extra: $25 for general or $50 for course-by-course. Ask your school or employer which report they accept before paying.",
+      "summaryEs": "Evalúe sus documentos escolares de otro país para trabajar o estudiar. La evaluación general cuesta $90; por curso cuesta $145, o $195 con promedio de calificaciones. La interpretación de documentos en español y portugués cuesta $25 adicionales para la evaluación general o $50 por curso. Antes de pagar, pregunte a la escuela o al empleador qué informe aceptan.",
+      "phone": "512-520-5686"
+    },
+    "sources": [
+      "https://cedevaluations.com/pricing/"
+    ],
+    "note": "Correct outdated prices, language surcharge, and contact phone; mailing address still needs confirmation."
+  },
+  {
+    "id": "0eVYeSFI5mYzoSfBwGnW",
+    "title": "World Education Services (WES)",
+    "before": {
+      "description": "They check your diploma or grades from another country so U.S. schools and jobs will accept them. This is a well-known national service, so some colleges require it by name. It costs about $118 to $214, so ask your advisor if this is the right evaluator for what you need.",
+      "summaryEs": "Revisan su diploma o calificaciones de otro país para que las escuelas y los trabajos de EE.UU. los acepten. Este es un servicio nacional muy conocido, así que algunos colleges lo requieren por nombre. Cuesta entre $118 y $214, así que pregunte a su asesor si este es el evaluador correcto para lo que necesita."
+    },
+    "patch": {
+      "description": "Have your diploma or grades from another country evaluated for U.S. schools or employers. U.S. reports start at $118 for document-by-document or $186 for course-by-course. ICAP packages cost $171 or $239. Delivery and other fees are extra. Ask your school or employer which evaluator and report they accept before paying.",
+      "summaryEs": "Evalúe su diploma o calificaciones de otro país para escuelas o empleadores de EE.UU. Los informes cuestan desde $118 por documento o $186 por curso. Los paquetes ICAP cuestan $171 o $239. El envío y otros cargos son adicionales. Antes de pagar, pregunte a la escuela o al empleador qué evaluador e informe aceptan."
+    },
+    "sources": [
+      "https://www.wes.org/evaluations/"
+    ],
+    "note": "Correct upper price and distinguish report/package fees; contact number remains to check."
+  },
+  {
+    "id": "tzZSsuElGbd1jNgnEsWN",
+    "title": "Massachusetts Rental Voucher Program (MRVP)",
+    "before": {
+      "actionLinks": [
+        {
+          "labelEn": "Apply for MRVP rental assistance",
+          "labelEs": "Solicite el subsidio de MRVP",
+          "url": "https://publichousingapplication.ocd.state.ma.us/"
+        }
+      ]
+    },
+    "patch": {
+      "actionLinks": [
+        {
+          "labelEn": "Apply for MRVP rental assistance",
+          "labelEs": "Solicite el subsidio de MRVP",
+          "url": "https://housingapplication.mass.gov/"
+        }
+      ]
+    },
+    "sources": [
+      "https://housingapplication.mass.gov/"
+    ],
+    "note": "Official CHAMP destination confirmed."
+  },
+  {
+    "id": "vlcPsxj2UaqtQJv6DIjB",
+    "title": "Consulate General of Peru — Boston",
+    "before": {
+      "url": "https://www.consulado.pe/es/boston/paginas/inicio.aspx"
+    },
+    "patch": {
+      "url": "https://www.gob.pe/consulado-del-peru-en-boston"
+    },
+    "sources": [
+      "https://www.gob.pe/consulado-del-peru-en-boston"
+    ],
+    "note": "Old link redirected here in browser; consulate identity, phone and address match."
+  }
+]
