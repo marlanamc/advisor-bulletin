@@ -2,15 +2,18 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { checkPage, checkWithRetry } from '../../scripts/check-production-health.mjs';
 
-function browser({ live = true, failedResponse = false } = {}) {
+const GENERIC_404 = 'Failed to load resource: the server responded with a status of 404 ()';
+
+function browser({ live = true, failedResponse = false, failedUrl = 'https://firestore.googleapis.com/google.firestore.v1.Firestore/Listen/channel?SID=secret', extraConsole = [] } = {}) {
   const handlers = {};
   const tab = {
     on: (event, fn) => { handlers[event] = fn; },
     goto: async () => {
       if (failedResponse) {
-        handlers.response({ status: () => 404, url: () => 'https://firestore.googleapis.com/Listen/channel?SID=secret' });
-        handlers.console({ type: () => 'error', text: () => 'Failed to load resource' });
+        handlers.response({ status: () => 404, url: () => failedUrl });
+        handlers.console({ type: () => 'error', text: () => GENERIC_404 });
       }
+      for (const text of extraConsole) handlers.console({ type: () => 'error', text: () => text });
       return { status: () => 200, ok: () => true };
     },
     waitForTimeout: async () => {},
@@ -28,10 +31,29 @@ test('cached cards cannot hide a failed live Firestore connection', async () => 
   assert.equal(result.liveFeedReceived, false);
   assert.match(result.reasons.join(), /No confirmed Firestore/);
 });
-test('transport diagnostics omit session tokens and still fail the attempt', async () => {
+test('transport diagnostics omit session tokens', async () => {
   const result = await checkPage(browser({ failedResponse: true }), page);
+  assert.deepEqual(result.failedRequests, [{ status: 404, url: 'https://firestore.googleapis.com/google.firestore.v1.Firestore/Listen/channel' }]);
+});
+test('a recycled Firestore Listen/channel 404 is forgiven when the live feed arrived', async () => {
+  const result = await checkPage(browser({ failedResponse: true }), page);
+  assert.equal(result.ok, true, result.reasons.join());
+  assert.equal(result.ignoredTransportErrors, 1);
+});
+test('a Listen/channel 404 still fails when the live feed never arrived', async () => {
+  const result = await checkPage(browser({ failedResponse: true, live: false }), page);
   assert.equal(result.ok, false);
-  assert.deepEqual(result.failedRequests, [{ status: 404, url: 'https://firestore.googleapis.com/Listen/channel' }]);
+  assert.match(result.reasons.join(), /1 console error/);
+});
+test('a 404 on anything other than Firestore Listen/channel still fails', async () => {
+  const result = await checkPage(browser({ failedResponse: true, failedUrl: 'https://ebhcsjobboard.web.app/assets/main.js' }), page);
+  assert.equal(result.ok, false);
+  assert.match(result.reasons.join(), /1 console error/);
+});
+test('other console errors are not hidden by a forgiven transport 404', async () => {
+  const result = await checkPage(browser({ failedResponse: true, extraConsole: ['Error loading bulletins: permission-denied'] }), page);
+  assert.equal(result.ok, false);
+  assert.match(result.reasons.join(), /1 console error/);
 });
 test('healthy pages are not retried', async () => {
   let calls = 0;
