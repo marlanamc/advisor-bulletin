@@ -47,6 +47,14 @@ function parseArgs(argv) {
   return args;
 }
 
+const GENERIC_404_CONSOLE_ERROR = /^Failed to load resource: the server responded with a status of 404\b/;
+
+function isFirestoreListenChannel404(request) {
+  return request.status === 404
+    && request.url.startsWith('https://firestore.googleapis.com/')
+    && request.url.endsWith('/Listen/channel');
+}
+
 export async function checkPage(browser, page) {
   const context = await browser.newContext();
   const tab = await context.newPage();
@@ -102,7 +110,27 @@ export async function checkPage(browser, page) {
       result.reasons.push(`Page body looks empty (${bodyText.length} chars of text)`);
     }
 
-    if (consoleErrors.length) result.reasons.push(`${consoleErrors.length} console error(s)`);
+    // Firestore's WebChannel transport long-polls Listen/channel and the
+    // backend sometimes answers a recycled session with 404; the SDK just
+    // reconnects. Chromium still logs a generic "Failed to load resource"
+    // console error for it (no URL in the text), which made this check fail
+    // ~1 run in 4 in Dec 2026 while the feed was live. Forgive exactly those
+    // — one console line per matching 404 — and only when the live feed was
+    // confirmed in this same attempt; anything else still fails the check.
+    const remainingConsoleErrors = [...consoleErrors];
+    result.ignoredTransportErrors = 0;
+    if (result.liveFeedReceived === true) {
+      let forgivable = failedRequests.filter(isFirestoreListenChannel404).length;
+      for (let i = remainingConsoleErrors.length - 1; i >= 0 && forgivable > 0; i--) {
+        if (GENERIC_404_CONSOLE_ERROR.test(remainingConsoleErrors[i])) {
+          remainingConsoleErrors.splice(i, 1);
+          forgivable--;
+          result.ignoredTransportErrors++;
+        }
+      }
+    }
+
+    if (remainingConsoleErrors.length) result.reasons.push(`${remainingConsoleErrors.length} console error(s)`);
     if (pageErrors.length) result.reasons.push(`${pageErrors.length} uncaught page error(s)`);
 
     result.ok = result.reasons.length === 0;
